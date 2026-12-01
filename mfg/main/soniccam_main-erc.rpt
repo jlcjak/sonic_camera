@@ -1,0 +1,32 @@
+ERC report (2026-12-01T10:38:05, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /Power, USB-C Hub, FT232HL & RP2040/
+
+***** Sheet /Cyclone IV E FPGA & Low-Skew Clock Tree/
+
+***** Sheet /Mic Octant 0 (MK1-MK8)/
+
+***** Sheet /Mic Octant 1 (MK9-MK16)/
+
+***** Sheet /Mic Octant 2 (MK17-MK24)/
+
+***** Sheet /Mic Octant 3 (MK25-MK32)/
+
+***** Sheet /Mic Octant 4 (MK33-MK40)/
+
+***** Sheet /Mic Octant 5 (MK41-MK48)/
+
+***** Sheet /Mic Octant 6 (MK49-MK56)/
+
+***** Sheet /Mic Octant 7 (MK57-MK64)/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

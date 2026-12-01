@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "SonicCam-64 Front Acoustic Baffle",
+  "source": "front_baffle.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 129.28,
+    "area_cm2": 573.16,
+    "size_x_mm": 176.0,
+    "size_y_mm": 176.0,
+    "size_z_mm": 9.0
+  }
+}

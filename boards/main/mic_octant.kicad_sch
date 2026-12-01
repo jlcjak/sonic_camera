@@ -1,0 +1,7785 @@
+(kicad_sch
+	(version 20261025)
+	(generator "eeschema")
+	(generator_version "10.99")
+	(uuid "f3c6fe87-38ae-5681-b970-eea430ae405a")
+	(paper "A3")
+	(title_block
+		(title "SonicCam-64 — PDM Mic Octant (8x SPH0641LM4H-1)")
+		(date "2026-12-01")
+		(rev "1.0")
+		(company "SonicCam Open Hardware")
+		(comment 1 "64x SPH0641LM4H-1 PDM Array | EP4CE10E22I7N | FT232HL | RP2040")
+	)
+	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SonicCam:SPH0641LM4H-1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "MK"
+				(at 2.54 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SPH0641LM4H-1"
+				(at 2.54 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.knowles.com/docs/default-source/default-document-library/sph0641lm4h-1-datasheet.pdf"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Knowles SiSonic Ultrasonic Bottom-Port PDM MEMS Microphone, 64.3dB SNR, LGA-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SPH0641LM4H-1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Knowles"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C497724"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SPH0641LM4H-1_0_1"
+				(rectangle
+					(start -10.16 6.35)
+					(end 10.16 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SPH0641LM4H-1_1_1"
+				(pin tri_state line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -11.43 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 11.43 270)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3.3VA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3VA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 17.78 15.24)
+		(end 401.32 236.22)
+		(stroke
+			(width 0.35)
+			(type dash)
+			(color 25 85 200 1)
+		)
+		(fill
+			(type color)
+			(color 244 248 255 0.45)
+		)
+		(uuid "584229d7-ac39-4dc7-8bc4-c3432bf88ea6")
+	)
+	(text "Shared low-skew PDM_CLK feeds all 8 mics; each pair shares 1 DATA line (Left: SEL=GND falling edge, Right: SEL=+3.3VA rising edge). Drop-in alt: MSM261DDB019."
+		(exclude_from_sim no)
+		(at 22.86 24.13 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(color 60 60 60 1)
+			)
+			(justify left)
+		)
+		(uuid "546bb306-a890-4e62-8001-5f596dcabf9b")
+	)
+	(text "MICROPHONE OCTANT — 4 STEREO PDM PAIRS (8x KNOWLES SPH0641LM4H-1, ULTRASONIC TO 80 kHz)"
+		(exclude_from_sim no)
+		(at 21.59 19.69 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+				(color 25 85 200 1)
+			)
+			(justify left)
+		)
+		(uuid "d6d4ad94-8eb7-4717-a34f-77f272c77ef7")
+	)
+	(junction
+		(at 259.08 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15c8c9dc-d216-403e-9c21-56113a663e1d")
+	)
+	(junction
+		(at 259.08 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e2eb447-0f1c-4a41-bec7-57f0623bc803")
+	)
+	(junction
+		(at 40.64 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2322f1f3-434f-4293-a114-7e70adf7461a")
+	)
+	(junction
+		(at 259.08 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "336ffc7f-a5b3-4c03-b19e-f8ccd0fa9072")
+	)
+	(junction
+		(at 119.38 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43399795-e0c0-406b-9c77-9802e24bbb25")
+	)
+	(junction
+		(at 119.38 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "527fb87c-7ea3-497c-8761-d6e7494bbcd5")
+	)
+	(junction
+		(at 287.02 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64c5dd4c-f214-4436-83d3-298402fe2376")
+	)
+	(junction
+		(at 287.02 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6f4080d8-bb2e-41ef-9927-35c53b64d679")
+	)
+	(junction
+		(at 40.64 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79ce7143-92ee-4c74-9d52-f0fdafbd9d7c")
+	)
+	(junction
+		(at 287.02 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87a08031-b8ba-4723-bffd-e2ab32e04ae3")
+	)
+	(junction
+		(at 119.38 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f2ea6f9-2142-429b-a021-05684ec069ba")
+	)
+	(junction
+		(at 259.08 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b728d15a-f105-4a7d-a524-6b92eac9130f")
+	)
+	(junction
+		(at 119.38 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce5a6a30-acb3-4709-83f3-2d1bdbf90772")
+	)
+	(junction
+		(at 287.02 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5ca6be3-1584-44a3-9e70-c67db99bff77")
+	)
+	(junction
+		(at 40.64 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa5c585b-dbca-49e4-acb6-f5955acf1b85")
+	)
+	(wire
+		(pts
+			(xy 259.08 186.69) (xy 292.1 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "0051fb18-3c5b-44e6-bbf7-6a210fa78500")
+	)
+	(wire
+		(pts
+			(xy 152.4 41.91) (xy 152.4 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "034e0682-a8a0-49d4-a990-1bce4fa24ecb")
+	)
+	(wire
+		(pts
+			(xy 218.44 60.96) (xy 218.44 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "07367ef9-ab0d-4faf-a996-004cad9133ce")
+	)
+	(wire
+		(pts
+			(xy 259.08 69.85) (xy 259.08 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b9bc207-7c9b-4ce7-a9b8-d75695fd9ef0")
+	)
+	(wire
+		(pts
+			(xy 119.38 166.37) (xy 119.38 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e60bf45-7e46-4cf5-9b3b-215267dc0139")
+	)
+	(wire
+		(pts
+			(xy 274.32 106.68) (xy 330.2 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "0f5a4c79-b010-4c1e-a04a-5a873050b609")
+	)
+	(wire
+		(pts
+			(xy 152.4 96.52) (xy 152.4 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b305237-5507-44bf-a303-52ecf1488fba")
+	)
+	(wire
+		(pts
+			(xy 292.1 90.17) (xy 292.1 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "1d3ab015-6760-483a-b5ca-bd153e3feea5")
+	)
+	(wire
+		(pts
+			(xy 259.08 46.99) (xy 259.08 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "1fde0360-e34d-424b-8b2b-386c620cecea")
+	)
+	(wire
+		(pts
+			(xy 231.14 200.66) (xy 243.84 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "21c949e5-b6d7-4f31-a25e-2809fcd15aa6")
+	)
+	(wire
+		(pts
+			(xy 243.84 205.74) (xy 218.44 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "2408ab96-b7e0-4862-ba40-2c3b8aa792ed")
+	)
+	(wire
+		(pts
+			(xy 119.38 90.17) (xy 152.4 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "2bdb8d70-382b-4d98-9c94-cfaac9e47c67")
+	)
+	(wire
+		(pts
+			(xy 243.84 109.22) (xy 218.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "2d7d4f78-82f5-40b4-8bc1-a03e28d259e4")
+	)
+	(wire
+		(pts
+			(xy 231.14 55.88) (xy 243.84 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "30b9f187-5356-40e8-baa8-c45cb369639c")
+	)
+	(wire
+		(pts
+			(xy 259.08 118.11) (xy 259.08 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31164610-ad1c-4df4-88e5-9b05905dc05b")
+	)
+	(wire
+		(pts
+			(xy 231.14 152.4) (xy 243.84 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "31dea737-2203-470e-afbe-7d71ca2f494c")
+	)
+	(wire
+		(pts
+			(xy 147.32 175.26) (xy 287.02 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "32a57f32-e277-4fe4-b26d-f4617e3dd582")
+	)
+	(wire
+		(pts
+			(xy 274.32 58.42) (xy 330.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "37385e6e-de64-42fb-9a92-1825a8ef5ba9")
+	)
+	(wire
+		(pts
+			(xy 40.64 35.56) (xy 40.64 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "38a1f779-6fd2-43d2-b642-3dd204fc1cfb")
+	)
+	(wire
+		(pts
+			(xy 104.14 109.22) (xy 96.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393bd269-d80d-41c5-bb6e-deb40c688a47")
+	)
+	(wire
+		(pts
+			(xy 96.52 205.74) (xy 96.52 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40562f40-ae74-4e20-bcee-cb8f9f2a75ad")
+	)
+	(wire
+		(pts
+			(xy 40.64 200.66) (xy 104.14 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "4428c369-8b19-419b-b2fc-71ee8e91cf02")
+	)
+	(wire
+		(pts
+			(xy 147.32 78.74) (xy 287.02 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "45f98e0a-0f9a-42da-b18f-f0f38b9ea63d")
+	)
+	(wire
+		(pts
+			(xy 152.4 144.78) (xy 152.4 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "467b8d0e-f462-4f48-9087-4f93896ea256")
+	)
+	(wire
+		(pts
+			(xy 292.1 48.26) (xy 292.1 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48413fce-43dc-442f-9d6d-3d7236cfa8ea")
+	)
+	(wire
+		(pts
+			(xy 292.1 138.43) (xy 292.1 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "4882850b-eebe-4d5f-a129-6b20559aed20")
+	)
+	(wire
+		(pts
+			(xy 119.38 186.69) (xy 152.4 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "4db21eb3-ed4b-4bb7-ab7d-cf3e5d064d7f")
+	)
+	(wire
+		(pts
+			(xy 40.64 55.88) (xy 104.14 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "5226ae77-26d3-4d91-a190-6eea3685e418")
+	)
+	(wire
+		(pts
+			(xy 259.08 41.91) (xy 292.1 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "5465080a-3d31-486c-aa39-c29de7ddd185")
+	)
+	(wire
+		(pts
+			(xy 274.32 154.94) (xy 330.2 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "54723bbc-a1b3-4613-a7ec-344c8330fb59")
+	)
+	(wire
+		(pts
+			(xy 96.52 60.96) (xy 96.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dff20dc-c3f2-40d2-a961-7fbc548d976b")
+	)
+	(wire
+		(pts
+			(xy 25.4 35.56) (xy 40.64 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "60a87b89-6ccf-4b2f-ba67-d4cd9480d0f4")
+	)
+	(wire
+		(pts
+			(xy 259.08 191.77) (xy 259.08 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "6503d163-c34a-4167-9b6c-e00770a70563")
+	)
+	(wire
+		(pts
+			(xy 147.32 154.94) (xy 147.32 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "65834c96-03f7-4df7-8795-d749fb54ff75")
+	)
+	(wire
+		(pts
+			(xy 259.08 166.37) (xy 259.08 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65a506e3-03fd-4d4d-84f0-72b737813fcb")
+	)
+	(wire
+		(pts
+			(xy 292.1 144.78) (xy 292.1 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "671e1e9f-50d1-4a3a-a909-b2aa360df424")
+	)
+	(wire
+		(pts
+			(xy 134.62 106.68) (xy 147.32 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "68a2df23-0e11-4645-b8ea-203d1387dc1f")
+	)
+	(wire
+		(pts
+			(xy 292.1 193.04) (xy 292.1 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc5f071-6d3e-48a9-a778-afb20d8ee92f")
+	)
+	(wire
+		(pts
+			(xy 119.38 118.11) (xy 119.38 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f9c6c51-062c-4574-90cb-c75780c9137c")
+	)
+	(wire
+		(pts
+			(xy 68.58 38.1) (xy 68.58 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71e01129-91ef-4a42-bbb5-3d143ba65329")
+	)
+	(wire
+		(pts
+			(xy 259.08 138.43) (xy 292.1 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "727df13c-ca0d-45b1-bb83-8e232878cafd")
+	)
+	(wire
+		(pts
+			(xy 243.84 60.96) (xy 218.44 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "72b2b333-fa7a-448b-8fa5-87393045fb18")
+	)
+	(wire
+		(pts
+			(xy 104.14 157.48) (xy 96.52 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7422e659-cade-4deb-893d-91dca3f5855d")
+	)
+	(wire
+		(pts
+			(xy 292.1 186.69) (xy 292.1 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "74ece62f-b3ab-40c1-9fdf-70e93d2ba683")
+	)
+	(wire
+		(pts
+			(xy 292.1 96.52) (xy 292.1 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "760234fd-0735-4c21-a7d2-306979d1dd12")
+	)
+	(wire
+		(pts
+			(xy 152.4 90.17) (xy 152.4 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "7e44c3e7-795f-495a-9c4c-ec790d819134")
+	)
+	(wire
+		(pts
+			(xy 287.02 127) (xy 287.02 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "823600b8-891f-4606-aaeb-e86e50540835")
+	)
+	(wire
+		(pts
+			(xy 119.38 191.77) (xy 119.38 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "85067245-9810-458d-ba46-136445dc036e")
+	)
+	(wire
+		(pts
+			(xy 243.84 157.48) (xy 218.44 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "8829d330-4f4e-4d8c-9e15-a44858620ad5")
+	)
+	(wire
+		(pts
+			(xy 287.02 175.26) (xy 287.02 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "88648bfd-7ebd-42c9-8a5b-2a8408b3c279")
+	)
+	(wire
+		(pts
+			(xy 287.02 78.74) (xy 287.02 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "8abe8199-9f83-4d9c-9e49-1781c53cf648")
+	)
+	(wire
+		(pts
+			(xy 152.4 186.69) (xy 152.4 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "8c15e888-921d-44eb-86e9-e85cd9f24a9d")
+	)
+	(wire
+		(pts
+			(xy 152.4 193.04) (xy 152.4 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90682266-e42a-4435-9a74-947782f12876")
+	)
+	(wire
+		(pts
+			(xy 119.38 46.99) (xy 119.38 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "926cec9b-0c61-4191-a60a-9f57e7f11784")
+	)
+	(wire
+		(pts
+			(xy 152.4 138.43) (xy 152.4 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "94a131a5-bba3-4b00-a498-65e76d899312")
+	)
+	(wire
+		(pts
+			(xy 259.08 95.25) (xy 259.08 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "94d4a633-5364-4c48-855a-2b50248ced18")
+	)
+	(wire
+		(pts
+			(xy 40.64 104.14) (xy 104.14 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "98e042b9-0143-4bd6-a43b-2e9c310654c3")
+	)
+	(wire
+		(pts
+			(xy 96.52 157.48) (xy 96.52 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a0510d-1175-4580-88e4-67f5b3089d20")
+	)
+	(wire
+		(pts
+			(xy 119.38 41.91) (xy 152.4 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "9a761be8-e92a-4d45-8cfe-3e9d8ad8b819")
+	)
+	(wire
+		(pts
+			(xy 119.38 138.43) (xy 152.4 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "9c208838-7876-4d08-9ae9-53e415f9175c")
+	)
+	(wire
+		(pts
+			(xy 40.64 152.4) (xy 104.14 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "9d7e49b1-ca67-4c15-a3c8-dd3d94377b83")
+	)
+	(wire
+		(pts
+			(xy 259.08 90.17) (xy 292.1 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "a279af16-7882-46e2-a28e-088ae4e0decf")
+	)
+	(wire
+		(pts
+			(xy 119.38 214.63) (xy 119.38 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b06a06a5-3fa4-448e-b98a-205e87da0fdb")
+	)
+	(wire
+		(pts
+			(xy 147.32 223.52) (xy 287.02 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "b5075e94-67f5-4569-aeec-ed51f70a9913")
+	)
+	(wire
+		(pts
+			(xy 152.4 48.26) (xy 152.4 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c22c95-a20c-4607-b6f2-e752442b536f")
+	)
+	(wire
+		(pts
+			(xy 259.08 214.63) (xy 259.08 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "badd9fb5-e0e9-4fad-a737-aa1ce5f84190")
+	)
+	(wire
+		(pts
+			(xy 119.38 143.51) (xy 119.38 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "baed8a07-cb38-4101-b13d-d10e9e039b78")
+	)
+	(wire
+		(pts
+			(xy 218.44 109.22) (xy 218.44 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "bbac20ea-736f-4643-ab90-d72be303e40e")
+	)
+	(wire
+		(pts
+			(xy 218.44 205.74) (xy 218.44 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "bc57bcbd-4e06-4c32-8528-6d2216ff8bfa")
+	)
+	(wire
+		(pts
+			(xy 147.32 58.42) (xy 147.32 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "bdea4378-c034-4ede-a16f-23aa0b830cb9")
+	)
+	(wire
+		(pts
+			(xy 134.62 203.2) (xy 147.32 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "c0bfaabc-c05e-4499-9498-c7b64018a5ca")
+	)
+	(wire
+		(pts
+			(xy 218.44 157.48) (xy 218.44 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "c0e590f0-96aa-4b35-85c6-d78f0479c9f3")
+	)
+	(wire
+		(pts
+			(xy 119.38 69.85) (xy 119.38 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8649c03-90f2-4add-a301-f1f95ea0ce32")
+	)
+	(wire
+		(pts
+			(xy 147.32 203.2) (xy 147.32 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "cd9ad823-1f9b-4f13-960e-df24ead05181")
+	)
+	(wire
+		(pts
+			(xy 274.32 203.2) (xy 330.2 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "dac97cdb-94fd-47f7-8434-9d40f80c8291")
+	)
+	(wire
+		(pts
+			(xy 119.38 95.25) (xy 119.38 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "dcdd2026-b567-403e-8716-f4c99d7b2a55")
+	)
+	(wire
+		(pts
+			(xy 96.52 109.22) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e357ac1a-c22a-431e-8021-edfae059141b")
+	)
+	(wire
+		(pts
+			(xy 292.1 41.91) (xy 292.1 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "e5ede26d-a681-4b72-b963-ac87a9092098")
+	)
+	(wire
+		(pts
+			(xy 287.02 223.52) (xy 287.02 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "e6136db4-a1a7-4459-bead-05a596784c00")
+	)
+	(wire
+		(pts
+			(xy 104.14 60.96) (xy 96.52 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea11fa93-7a07-4629-aced-89a1ec094ef8")
+	)
+	(wire
+		(pts
+			(xy 134.62 58.42) (xy 147.32 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "ec246c8f-f14b-4c63-b21b-265818c90cbb")
+	)
+	(wire
+		(pts
+			(xy 68.58 33.02) (xy 68.58 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "ec938383-8a97-4674-938c-2a3e7d99f385")
+	)
+	(wire
+		(pts
+			(xy 259.08 143.51) (xy 259.08 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 200 35 35 1)
+		)
+		(uuid "ed47ec25-fb0a-4213-a0e8-ba9f77fcc463")
+	)
+	(wire
+		(pts
+			(xy 147.32 106.68) (xy 147.32 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "ef149d76-151e-40af-ac9e-3c99f7ed9e42")
+	)
+	(wire
+		(pts
+			(xy 134.62 154.94) (xy 147.32 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "f88836e3-defd-430a-a92f-81fdf8f1163f")
+	)
+	(wire
+		(pts
+			(xy 104.14 205.74) (xy 96.52 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9106693-be63-4f84-b34b-be26e2a8ec7c")
+	)
+	(wire
+		(pts
+			(xy 147.32 127) (xy 287.02 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 25 85 200 1)
+		)
+		(uuid "fc7d6bce-531d-4b3b-8d2f-8bc0e3c83250")
+	)
+	(wire
+		(pts
+			(xy 231.14 104.14) (xy 243.84 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 195 100 0 1)
+		)
+		(uuid "fdb24880-9cc5-479e-a029-650bebfd07ff")
+	)
+	(label "PDM_CLK"
+		(at 231.14 200.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "16adf324-5619-4186-9d02-0856bc221b1f")
+	)
+	(label "PDM_CLK"
+		(at 231.14 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e685f0a-4fa2-4112-b1f3-e2dc6293d068")
+	)
+	(label "PDM_CLK"
+		(at 231.14 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "589c9726-20fe-4f7a-bd5b-da78f98fa1be")
+	)
+	(label "PDM_CLK"
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4cc134d-2e5a-4ceb-9e70-f84298877b0a")
+	)
+	(label "PDM_CLK"
+		(at 231.14 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6386849-9db0-477b-84a9-74b92c485303")
+	)
+	(hierarchical_label "PDM_D_1"
+		(shape output)
+		(at 330.2 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 25 85 200 1)
+			)
+			(justify left)
+		)
+		(uuid "07e256e8-1fee-4bdf-8d2e-66a0e2be68e4")
+	)
+	(hierarchical_label "PDM_D_2"
+		(shape output)
+		(at 330.2 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 25 85 200 1)
+			)
+			(justify left)
+		)
+		(uuid "3cdbbc50-25eb-4027-ae9b-c4cb7920b870")
+	)
+	(hierarchical_label "PDM_CLK"
+		(shape input)
+		(at 25.4 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 195 100 0 1)
+			)
+			(justify right)
+		)
+		(uuid "81304d9a-935e-4532-bdaa-4414fd131385")
+	)
+	(hierarchical_label "PDM_D_3"
+		(shape output)
+		(at 330.2 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 25 85 200 1)
+			)
+			(justify left)
+		)
+		(uuid "9e713569-148e-42fb-938f-ed15cc20ac83")
+	)
+	(hierarchical_label "PDM_D_0"
+		(shape output)
+		(at 330.2 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 25 85 200 1)
+			)
+			(justify left)
+		)
+		(uuid "b392177c-7337-4450-8163-1a7232424ea9")
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 119.38 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03b99a7c-3036-5d81-8740-38ffb7b4773e")
+		(property "Reference" "#PWR04027"
+			(at 121.92 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 119.38 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aeaf600c-d556-4be4-a52b-85637ad80efb")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0520966e-dada-5e59-b3cd-b4c970534a60")
+		(property "Reference" "#PWR04032"
+			(at 261.62 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e373c967-8782-4887-83ad-542f538b2c74")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 259.08 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07f773ce-90ce-5156-ba37-ba65072f8151")
+		(property "Reference" "#PWR04022"
+			(at 261.62 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 259.08 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "237494a7-378c-4151-a014-708b9c2984de")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08478795-e0e5-508f-b8ac-40dd64652c17")
+		(property "Reference" "#PWR04020"
+			(at 154.94 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92cabb42-a32c-4859-8bca-a27c86c498be")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 218.44 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "091f6a3f-1c55-50d7-a453-e28e5615818e")
+		(property "Reference" "#PWR04010"
+			(at 220.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 218.44 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd2a5ec6-c0fa-4bf4-b58e-be90c52a8847")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2225c267-6198-5282-8926-88fde9e74952")
+		(property "Reference" "#PWR04017"
+			(at 99.06 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e942b986-b9a8-40f1-b99a-6d1bda900fee")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 292.1 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2885cd5f-aaf8-5314-9449-bc2970174abc")
+		(property "Reference" "C106"
+			(at 294.64 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 292.1 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 292.1 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 292.1 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 292.1 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4f45f5a-01f3-4276-a3f2-861339a82da4")
+		)
+		(pin "2"
+			(uuid "a2cf7f7b-ffbd-4dbc-9ef0-2db7bce5db6c")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C106")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C138")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C130")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C146")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C114")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C122")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C162")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2929eb49-3ea4-59f4-9b8a-d913a99da150")
+		(property "Reference" "C105"
+			(at 154.94 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 154.94 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 152.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 152.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 152.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 152.4 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8241d37-4cdc-4685-bbcb-2a1d01af48e9")
+		)
+		(pin "2"
+			(uuid "d443fa4e-ec4b-407f-9acd-321b89d8447b")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C105")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C137")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C129")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C145")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C113")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C121")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C161")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 259.08 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d8c9f99-c9ab-5d14-8bbc-cb10d4324f90")
+		(property "Reference" "#PWR04030"
+			(at 261.62 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 259.08 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72f65afd-cfc9-4ffd-a8f2-6799107530fe")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34905ef4-4505-5f03-8266-84b2f42c7e9d")
+		(property "Reference" "#PWR04015"
+			(at 294.64 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abe71d87-72b4-47e0-89e1-241059a814f2")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 292.1 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3af42dd5-0c92-5e41-9e3e-e161d8d38fda")
+		(property "Reference" "C102"
+			(at 294.64 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 292.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 292.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 292.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 292.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c27f32cd-7f13-478d-9b49-85ea0cbb630b")
+		)
+		(pin "2"
+			(uuid "bf77cc0d-7c44-4b2a-9407-d23effc0134f")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C102")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C134")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C126")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C142")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C110")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C118")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C158")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4caac1a5-acd3-5396-93d1-612c6141d73b")
+		(property "Reference" "#PWR04005"
+			(at 121.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3832dba5-fbbb-46c4-b8bf-9cd5a6edc11b")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 119.38 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e2f47d1-6616-5961-bf45-698afe1fe259")
+		(property "Reference" "#PWR04003"
+			(at 121.92 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 119.38 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edd4edb1-d47b-4705-8231-c1c48ef2b878")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 119.38 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a7c04b5-fc53-52d9-a7b1-ecc15c4ecb18")
+		(property "Reference" "MK7"
+			(at 132.08 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 132.08 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 119.38 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31ed2183-0297-4ca3-9afc-3f1ddac8176f")
+		)
+		(pin "2"
+			(uuid "1d3dad94-45a1-4341-9372-84a9b28132b9")
+		)
+		(pin "3"
+			(uuid "95998197-b678-4082-be2a-61b5cdfbf479")
+		)
+		(pin "4"
+			(uuid "d4802deb-7662-4cce-89cc-01fdab3b1918")
+		)
+		(pin "5"
+			(uuid "1eede599-2e0c-4c0d-9995-fe5278ba3862")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK7")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK39")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK31")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK47")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK15")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK23")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK63")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ee48fbb-9d13-55fc-8fa7-34597ced633f")
+		(property "Reference" "#PWR04023"
+			(at 294.64 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cdee309-ffe0-4a53-b361-ca70c8eed18e")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 119.38 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6265484b-def8-5a6f-b4f5-f1fc713c3ad6")
+		(property "Reference" "MK1"
+			(at 132.08 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 132.08 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 119.38 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c30aeed7-5fe8-4650-becc-ec17e96a7641")
+		)
+		(pin "2"
+			(uuid "27bd05f3-2d92-4842-a534-97aaf056b673")
+		)
+		(pin "3"
+			(uuid "48450b85-c4d4-42a4-a0d9-b1dcb447b337")
+		)
+		(pin "4"
+			(uuid "0b9524d3-5f90-4a14-8654-bb64c70e337c")
+		)
+		(pin "5"
+			(uuid "963ccc01-ebf4-4b2b-9459-684fb6294ae6")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK1")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK33")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK25")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK41")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK9")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK17")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK57")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71b7713d-e909-5f0b-a50d-5f435848b512")
+		(property "Reference" "#PWR04008"
+			(at 261.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38a8bc98-0801-4367-a909-69f596bcf081")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 119.38 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7998825e-46d9-5ae2-83cb-55af74a97627")
+		(property "Reference" "#PWR04011"
+			(at 121.92 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 119.38 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "255ec76f-26f4-446f-b0a0-76c13f25dcb3")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 259.08 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7afdee2d-ebd8-5416-8253-089eab8bd03b")
+		(property "Reference" "MK2"
+			(at 271.78 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 271.78 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 259.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 259.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 259.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 259.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd0af9a7-0c7b-4ac2-9800-e528f961e997")
+		)
+		(pin "2"
+			(uuid "e16b1f46-59ee-4b88-8a65-4e66cc47066b")
+		)
+		(pin "3"
+			(uuid "c67a4d85-0d68-4141-a1e5-e4b5bc187dc5")
+		)
+		(pin "4"
+			(uuid "2304bfdb-4c29-41c9-b585-57f2300129bb")
+		)
+		(pin "5"
+			(uuid "9a693935-6504-4982-9828-a521a5b7c9fe")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK2")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK34")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK26")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK42")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK10")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK18")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK58")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 292.1 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "836eb96d-2626-5cc4-b942-08d0091e4d59")
+		(property "Reference" "C104"
+			(at 294.64 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 292.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 292.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 292.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 292.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a021a19-d061-4c6e-8eb5-27383c85a0a0")
+		)
+		(pin "2"
+			(uuid "9a25adb3-9326-4e41-995c-7b23279002bb")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C104")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C136")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C128")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C144")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C112")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C120")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C160")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C152")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 292.1 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "855a2de4-6153-5806-9f06-06c4e8d641df")
+		(property "Reference" "C108"
+			(at 294.64 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 292.1 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 292.1 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 292.1 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 292.1 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1939d363-8e35-471b-aba0-46992a1385de")
+		)
+		(pin "2"
+			(uuid "2375b121-a263-468a-8ec4-4cdadd6506d3")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C108")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C140")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C132")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C148")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C116")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C124")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C164")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 119.38 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "87a54011-236d-5655-b2a8-2709750a5d73")
+		(property "Reference" "MK3"
+			(at 132.08 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 132.08 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 119.38 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47d0b2cc-8d08-43bb-95f0-74fe50c14196")
+		)
+		(pin "2"
+			(uuid "272bb6dd-3481-44bb-8a14-fadecdec521a")
+		)
+		(pin "3"
+			(uuid "2a481c69-ef37-4eb1-a08e-149ae43e5fa1")
+		)
+		(pin "4"
+			(uuid "edaf75be-c062-40a7-afdf-33ef34fea3e2")
+		)
+		(pin "5"
+			(uuid "a637f5da-91c1-4406-a81c-7178473b71cc")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK3")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK35")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK27")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK43")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK11")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK19")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK59")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ae0718b-c774-5075-b2e0-1eb9d35328bc")
+		(property "Reference" "#PWR04013"
+			(at 121.92 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6849905e-e890-4ee2-8e6d-397e0a598fc9")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8af5579c-66e8-5037-b48b-0ade1995ba1b")
+		(property "Reference" "C101"
+			(at 154.94 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 154.94 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 152.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 152.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 152.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 152.4 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ad41480-7e2c-4666-8c8a-7dd8d6ccc471")
+		)
+		(pin "2"
+			(uuid "5ce4e538-32c1-4c72-bcd8-c4d125751efd")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C101")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C133")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C125")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C141")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C109")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C117")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C157")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C149")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92957842-cd13-595a-9d81-0923b6a7ab1c")
+		(property "Reference" "#PWR04009"
+			(at 99.06 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "630e6696-86fd-485d-a715-4488a011c7d9")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "999b842c-305b-58e8-9fa8-b30bd149ffbb")
+		(property "Reference" "C103"
+			(at 154.94 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 154.94 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 152.4 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 152.4 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 152.4 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 152.4 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9dd7e28a-2da2-4cfe-b94a-26090d16ab94")
+		)
+		(pin "2"
+			(uuid "2f5e835e-5346-489e-9bdf-9d08c2eca3f8")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C103")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C135")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C127")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C143")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C111")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C119")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C159")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 119.38 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a111fcf-812a-5c9a-9df0-5fb7bc09a32f")
+		(property "Reference" "#PWR04019"
+			(at 121.92 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 119.38 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9fc1a87f-d8b3-4554-973e-a96f025d55c1")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d5f0d0c-821a-5b86-84e3-1ba7c49b4bfa")
+		(property "Reference" "#PWR04007"
+			(at 294.64 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92568a7b-55a3-4f7f-a3f6-be020320f9ff")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f7310fa-983f-55e9-bc8c-7187b9d119a6")
+		(property "Reference" "#PWR04024"
+			(at 261.62 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8f74f58-e8c9-4b07-9e8b-c967832f796a")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2f91751-1029-570c-a1fa-902ef367d8b9")
+		(property "Reference" "#PWR04004"
+			(at 154.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9d5f413-f786-4a34-a819-af7d1bb0a308")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa38be6b-ead7-50e2-bc3e-0b599664ffdf")
+		(property "Reference" "C107"
+			(at 154.94 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 154.94 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 152.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 152.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 152.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 152.4 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdc50428-60d2-4f6e-b2ef-cb8456a7a386")
+		)
+		(pin "2"
+			(uuid "26a25c69-0079-44d1-9fc1-a78106248e3c")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C107")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C139")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C131")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C147")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C115")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C123")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C163")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 119.38 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac852124-5dff-54f0-bed7-bbda2fbef1df")
+		(property "Reference" "MK5"
+			(at 132.08 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 132.08 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 119.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42d11aab-b3d4-4834-8108-29fe65bc181f")
+		)
+		(pin "2"
+			(uuid "f7418a6e-d408-4e8b-a551-32c50fd0d557")
+		)
+		(pin "3"
+			(uuid "eae4a907-c6a2-41b9-ba46-a9c60cd75c3b")
+		)
+		(pin "4"
+			(uuid "641dc684-b304-421f-ae37-2cfaf46cad55")
+		)
+		(pin "5"
+			(uuid "cefe2aac-cfd7-4730-8a1b-b560e79b281a")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK5")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK37")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK29")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK45")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK13")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK21")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK61")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 218.44 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae7f4414-301f-58c5-9d40-142ec2308483")
+		(property "Reference" "#PWR04034"
+			(at 220.98 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 218.44 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f982ef93-c690-4402-a6f1-fea07e40399b")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 218.44 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aff2c806-b504-5b64-a8d1-44a386bf12b6")
+		(property "Reference" "#PWR04026"
+			(at 220.98 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 218.44 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "132621bd-215f-4bac-9498-5448704555c4")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 259.08 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1d04feb-7f6b-5015-bde8-869fa1c51595")
+		(property "Reference" "#PWR04006"
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 259.08 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fb54eba-3ac4-4ebf-9843-f92acd45cece")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 259.08 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6456150-a98b-5481-85c6-4ca761f85256")
+		(property "Reference" "MK8"
+			(at 271.78 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 271.78 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 259.08 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f8c3cce-e2ce-4924-9dce-e9c338570857")
+		)
+		(pin "2"
+			(uuid "cb9d80ff-5ca8-4b56-a517-f83beb8c0e2b")
+		)
+		(pin "3"
+			(uuid "9cdcf3f0-5033-4849-832c-9b7a3d870714")
+		)
+		(pin "4"
+			(uuid "433663c9-3ac4-439c-a3b7-dbca36be8839")
+		)
+		(pin "5"
+			(uuid "797fd3bf-a311-46ea-957a-d69add3a4a90")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK8")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK40")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK32")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK48")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK16")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK24")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK64")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6a00623-add5-511c-96b9-12cac8a70ae6")
+		(property "Reference" "#PWR04002"
+			(at 71.12 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "420d1aee-fbdc-4e4d-a4e4-9532962708a4")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 259.08 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb517a52-3f49-55e8-95ea-41c5852b8bbe")
+		(property "Reference" "MK6"
+			(at 271.78 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 271.78 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 259.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14a6041c-eef3-43d9-8b39-ddcf9d347eea")
+		)
+		(pin "2"
+			(uuid "a87a58cb-e044-4d05-84ba-d73131b84c49")
+		)
+		(pin "3"
+			(uuid "5a4a4c64-8c33-4dbe-92b0-b3ed78eb2b79")
+		)
+		(pin "4"
+			(uuid "aff5a7e2-f2bd-4b93-9b31-67a0e8a7050b")
+		)
+		(pin "5"
+			(uuid "cdb4d389-477a-4ca7-896b-fd8d21673a7d")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK6")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK38")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK30")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK46")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK14")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK22")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK62")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc4799b0-2b73-574e-8832-22292f9c71b2")
+		(property "Reference" "#PWR04031"
+			(at 294.64 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 292.1 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58376518-1782-4ed8-904e-4c63611760e0")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SonicCam:SPH0641LM4H-1")
+		(at 259.08 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf1b551f-bfbd-53c1-a5c3-7974ed102d2b")
+		(property "Reference" "MK4"
+			(at 271.78 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SPH0641LM4H-1"
+			(at 271.78 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SonicCam:Knowles_SPH0641_LGA-5_3.5x2.65mm"
+			(at 259.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SPH0641LM4H-1"
+			(at 259.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Knowles"
+			(at 259.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C497724"
+			(at 259.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8cafef1-0430-485d-a4fc-dd3b66a211ea")
+		)
+		(pin "2"
+			(uuid "52faef1f-920f-4725-b57b-9a7306c3613c")
+		)
+		(pin "3"
+			(uuid "0d6fdf3b-3fef-40df-8e7b-2d9cc1288ab1")
+		)
+		(pin "4"
+			(uuid "12c1ed20-5a81-4cfc-bb1d-8aaceaa92625")
+		)
+		(pin "5"
+			(uuid "ca3e3c44-9b70-4ec0-8e9b-c6d7e09a3e7b")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "MK4")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "MK36")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "MK28")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "MK44")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "MK12")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "MK20")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "MK60")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "MK52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 210.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c304106b-93e2-573d-8edf-c284167912eb")
+		(property "Reference" "#PWR04033"
+			(at 99.06 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94ebcfe5-03f1-4a70-a00d-2e2f115a4050")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd954503-f294-5ed0-b1c5-bec7d58d8e94")
+		(property "Reference" "#PWR04025"
+			(at 99.06 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "598d1896-4c43-4a33-bc6b-002d691a871e")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 259.08 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d034040c-c8a6-5fe4-b5fa-b2f2fd8c14b3")
+		(property "Reference" "#PWR04014"
+			(at 261.62 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 259.08 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20512aac-73df-4c36-a8d1-002f49a40128")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 218.44 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d80d9e0b-095e-558f-899f-6aa585bc4615")
+		(property "Reference" "#PWR04018"
+			(at 220.98 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 218.44 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9d77949-3698-4a26-86cf-d913ef732ca1")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec7e6593-0850-5dd4-9347-658045a018ad")
+		(property "Reference" "#PWR04021"
+			(at 121.92 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "788e6f1d-eaa3-49da-9b92-9eda57a56ead")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 259.08 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f155dc3b-8891-57ab-a7e0-8e6ce48d2295")
+		(property "Reference" "#PWR04016"
+			(at 261.62 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 259.08 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 259.08 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0bf8e46-21c8-43aa-9916-0ef4cdd2c561")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f76eadf3-740f-5193-a92b-ce172daec61b")
+		(property "Reference" "#PWR04012"
+			(at 154.94 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad4bd44a-fd98-47ff-a510-714b2e51221e")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 217.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9ea7fbf-23da-5ad8-9265-756b48b7f66f")
+		(property "Reference" "#PWR04029"
+			(at 121.92 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 119.38 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 119.38 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca573a7b-cc1c-4a2c-ac35-3ebd24e7917a")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 68.58 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fac1a145-614b-5409-8e84-97917108583e")
+		(property "Reference" "C170"
+			(at 71.12 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 71.12 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 68.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KP8NNNC"
+			(at 68.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 68.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
+			(at 68.58 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "492eaf10-ea0f-4b0e-91c0-490e15a2ac7a")
+		)
+		(pin "2"
+			(uuid "ac5b75ad-3a46-465a-b04b-8525c6afa47a")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "C170")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "C174")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "C173")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "C175")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "C171")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "C172")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "C177")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "C176")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 195.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe0c806c-5ff5-50fc-b4c9-2ceeffe52a75")
+		(property "Reference" "#PWR04028"
+			(at 154.94 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4f56b6f-5e7b-4f0e-ad3a-0ae93cd20985")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3VA")
+		(at 68.58 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffcccfca-38dc-5b9f-9407-47aafeb01a75")
+		(property "Reference" "#PWR04001"
+			(at 71.12 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 68.58 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8f643e4-2413-407a-9bfc-39357220bb32")
+		)
+		(instances
+			(project "soniccam_main"
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+				(path "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7"
+					(reference "#PWR04001")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "SonicCam")(type "KiCad")(uri "${KIPRJMOD}/libs/soniccam.pretty")(options "")(descr "SonicCam-64 custom verified footprints"))
+)

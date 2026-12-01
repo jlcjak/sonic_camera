@@ -1,0 +1,87 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-01T10:38:08",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06",
+            "violations": []
+        },
+        {
+            "path": "/Power, USB-C Hub, FT232HL & RP2040/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/9206bfa9-f15c-52ff-a768-63103ecc9206",
+            "violations": []
+        },
+        {
+            "path": "/Cyclone IV E FPGA & Low-Skew Clock Tree/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/7fcaff80-9d47-5a46-99dd-80bdf31a3b76",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 0 (MK1-MK8)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/045d33e0-05ad-5b4c-a162-783860aa9960",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 1 (MK9-MK16)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/36384db3-3d11-56f4-8e2a-b0e2c4b0b940",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 2 (MK17-MK24)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/410bd6df-808d-5c54-856a-8b4ec4b2e53d",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 3 (MK25-MK32)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/1ef650dc-6043-5d35-ab76-08fc2baff53c",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 4 (MK33-MK40)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/0d8e2896-2274-5d77-bab9-759fd3c9d9c3",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 5 (MK41-MK48)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/27c2b0f6-c1a7-5fe0-b222-e28949ccb29d",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 6 (MK49-MK56)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/6d9735a7-c16c-51b9-8cdf-fbd5fa4d12a7",
+            "violations": []
+        },
+        {
+            "path": "/Mic Octant 7 (MK57-MK64)/",
+            "uuid_path": "/d27ac8a2-9ea0-5dd9-ab0e-2c81b9959b06/626fdd85-1e10-537e-b3bf-bbae1bb132ed",
+            "violations": []
+        }
+    ],
+    "source": "soniccam_main.kicad_sch"
+}

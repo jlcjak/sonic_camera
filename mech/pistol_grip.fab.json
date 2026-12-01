@@ -1,0 +1,18 @@
+{
+  "kind": "3dp",
+  "name": "SonicCam-64 Ergonomic Pistol Grip",
+  "source": "pistol_grip.step",
+  "qty": 1,
+  "options": {
+    "process": "mjf",
+    "material": "pa12",
+    "color": "black"
+  },
+  "features": {
+    "volume_cm3": 160.98,
+    "area_cm2": 272.13,
+    "size_x_mm": 170.0,
+    "size_y_mm": 86.0,
+    "size_z_mm": 56.0
+  }
+}

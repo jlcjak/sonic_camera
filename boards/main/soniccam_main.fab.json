@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "SonicCam-64 Main Board",
+  "source": "soniccam_main.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "black",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 168.1,
+    "height_mm": 168.1,
+    "min_drill_mm": 0.2
+  }
+}
