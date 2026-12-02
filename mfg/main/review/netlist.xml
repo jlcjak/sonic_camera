@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/home/kostas/backplane_projects/sound_camera/boards/main/soniccam_main.kicad_sch</source>
-    <date>2026-12-01T10:15:03</date>
+    <source>boards/main/soniccam_main.kicad_sch</source>
+    <date>2026-12-02T13:21:35</date>
     <tool>Eeschema 10.99.0-bp.12.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -3032,20 +3032,21 @@
       </units>
     </comp>
     <comp ref="U4">
-      <value>RT9013-33GB</value>
+      <value>AP2112K-3.3TRG1</value>
       <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/AP2112.pdf</datasheet>
       <fields>
-        <field name="MPN">RT9013-33GB</field>
-        <field name="Manufacturer">Richtek</field>
-        <field name="LCSC">C47773</field>
+        <field name="MPN">AP2112K-3.3TRG1</field>
+        <field name="Manufacturer">Diodes Incorporated</field>
+        <field name="LCSC">C51118</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
-        <field name="Datasheet"/>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/AP2112.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="SonicCam" part="RT9013-33GB" description="500mA High-PSRR Low-Noise 3.3V LDO Regulator, SOT-23-5"/>
-      <property name="MPN" value="RT9013-33GB"/>
-      <property name="Manufacturer" value="Richtek"/>
-      <property name="LCSC" value="C47773"/>
+      <property name="MPN" value="AP2112K-3.3TRG1"/>
+      <property name="Manufacturer" value="Diodes Incorporated"/>
+      <property name="LCSC" value="C51118"/>
       <property name="Sheetname" value="Power, USB-C Hub, FT232HL &amp; RP2040"/>
       <property name="Sheetfile" value="power_usb_mcu.kicad_sch"/>
       <sheetpath names="/Power, USB-C Hub, FT232HL &amp; RP2040/" tstamps="/9206bfa9-f15c-52ff-a768-63103ecc9206/"/>
@@ -10412,59 +10413,59 @@
       <node ref="U1" pin="91" pinfunction="CLK4/DC_2p_91" pintype="input"/>
     </net>
     <net code="20" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D0" class="Default">
-      <node ref="U1" pin="52" pinfunction="IO_B11p_52" pintype="bidirectional"/>
+      <node ref="U1" pin="70" pinfunction="IO_B21p_70" pintype="bidirectional"/>
       <node ref="U7" pin="13" pinfunction="ADBUS0_13" pintype="bidirectional"/>
     </net>
     <net code="21" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D1" class="Default">
-      <node ref="U1" pin="53" pinfunction="IO_B11n_53" pintype="bidirectional"/>
+      <node ref="U1" pin="69" pinfunction="IO_69" pintype="bidirectional"/>
       <node ref="U7" pin="14" pinfunction="ADBUS1_14" pintype="bidirectional"/>
     </net>
     <net code="22" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D2" class="Default">
-      <node ref="U1" pin="54" pinfunction="IO_B12p_54" pintype="bidirectional"/>
+      <node ref="U1" pin="68" pinfunction="IO_B20n_68" pintype="bidirectional"/>
       <node ref="U7" pin="15" pinfunction="ADBUS2_15" pintype="bidirectional"/>
     </net>
     <net code="23" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D3" class="Default">
-      <node ref="U1" pin="55" pinfunction="IO_B12n_55" pintype="bidirectional"/>
+      <node ref="U1" pin="67" pinfunction="IO/RDN2_67" pintype="bidirectional"/>
       <node ref="U7" pin="16" pinfunction="ADBUS3_16" pintype="bidirectional"/>
     </net>
     <net code="24" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D4" class="Default">
-      <node ref="U1" pin="58" pinfunction="IO_B15p_58" pintype="bidirectional"/>
+      <node ref="U1" pin="66" pinfunction="IO/RUP2_66" pintype="bidirectional"/>
       <node ref="U7" pin="17" pinfunction="ADBUS4_17" pintype="bidirectional"/>
     </net>
     <net code="25" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D5" class="Default">
-      <node ref="U1" pin="59" pinfunction="IO_B16p_59" pintype="bidirectional"/>
+      <node ref="U1" pin="65" pinfunction="IO/VREFB4N0_65" pintype="bidirectional"/>
       <node ref="U7" pin="18" pinfunction="ADBUS5_18" pintype="bidirectional"/>
     </net>
     <net code="26" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D6" class="Default">
-      <node ref="U1" pin="60" pinfunction="IO_B16n_60" pintype="bidirectional"/>
+      <node ref="U1" pin="64" pinfunction="IO_64" pintype="bidirectional"/>
       <node ref="U7" pin="19" pinfunction="ADBUS6_19" pintype="bidirectional"/>
     </net>
     <net code="27" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_D7" class="Default">
-      <node ref="U1" pin="64" pinfunction="IO_64" pintype="bidirectional"/>
+      <node ref="U1" pin="60" pinfunction="IO_B16n_60" pintype="bidirectional"/>
       <node ref="U7" pin="20" pinfunction="ADBUS7_20" pintype="bidirectional"/>
     </net>
     <net code="28" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_OE_N" class="Default">
-      <node ref="U1" pin="70" pinfunction="IO_B21p_70" pintype="bidirectional"/>
+      <node ref="U1" pin="52" pinfunction="IO_B11p_52" pintype="bidirectional"/>
       <node ref="U7" pin="30" pinfunction="ACBUS6_30" pintype="bidirectional"/>
     </net>
     <net code="29" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_RD_N" class="Default">
-      <node ref="U1" pin="67" pinfunction="IO/RDN2_67" pintype="bidirectional"/>
+      <node ref="U1" pin="55" pinfunction="IO_B12n_55" pintype="bidirectional"/>
       <node ref="U7" pin="26" pinfunction="ACBUS2_26" pintype="bidirectional"/>
     </net>
     <net code="30" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_RXF_N" class="Default">
-      <node ref="U1" pin="65" pinfunction="IO/VREFB4N0_65" pintype="bidirectional"/>
+      <node ref="U1" pin="59" pinfunction="IO_B16p_59" pintype="bidirectional"/>
       <node ref="U7" pin="21" pinfunction="ACBUS0_21" pintype="bidirectional"/>
     </net>
     <net code="31" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_SIWU_N" class="Default">
-      <node ref="U1" pin="69" pinfunction="IO_69" pintype="bidirectional"/>
+      <node ref="U1" pin="53" pinfunction="IO_B11n_53" pintype="bidirectional"/>
       <node ref="U7" pin="28" pinfunction="ACBUS4_28" pintype="bidirectional"/>
     </net>
     <net code="32" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_TXE_N" class="Default">
-      <node ref="U1" pin="66" pinfunction="IO/RUP2_66" pintype="bidirectional"/>
+      <node ref="U1" pin="58" pinfunction="IO_B15p_58" pintype="bidirectional"/>
       <node ref="U7" pin="25" pinfunction="ACBUS1_25" pintype="bidirectional"/>
     </net>
     <net code="33" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/FT_WR_N" class="Default">
-      <node ref="U1" pin="68" pinfunction="IO_B20n_68" pintype="bidirectional"/>
+      <node ref="U1" pin="54" pinfunction="IO_B12p_54" pintype="bidirectional"/>
       <node ref="U7" pin="27" pinfunction="ACBUS3_27" pintype="bidirectional"/>
     </net>
     <net code="34" name="/Cyclone IV E FPGA &amp; Low-Skew Clock Tree/JTAG_TCK" class="Default">
@@ -10595,7 +10596,7 @@
     <net code="50" name="/PDM_D0" class="PDM_DATA">
       <node ref="MK1" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
       <node ref="MK2" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
-      <node ref="U1" pin="2" pinfunction="IO_2" pintype="bidirectional"/>
+      <node ref="U1" pin="3" pinfunction="IO_3" pintype="bidirectional"/>
     </net>
     <net code="51" name="/PDM_D1" class="PDM_DATA">
       <node ref="MK3" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
@@ -10615,12 +10616,12 @@
     <net code="54" name="/PDM_D4" class="PDM_DATA">
       <node ref="MK10" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
       <node ref="MK9" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
-      <node ref="U1" pin="1" pinfunction="IO_1" pintype="bidirectional"/>
+      <node ref="U1" pin="2" pinfunction="IO_2" pintype="bidirectional"/>
     </net>
     <net code="55" name="/PDM_D5" class="PDM_DATA">
       <node ref="MK11" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
       <node ref="MK12" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
-      <node ref="U1" pin="3" pinfunction="IO_3" pintype="bidirectional"/>
+      <node ref="U1" pin="1" pinfunction="IO_1" pintype="bidirectional"/>
     </net>
     <net code="56" name="/PDM_D6" class="PDM_DATA">
       <node ref="MK13" pin="1" pinfunction="DATA_1" pintype="tri_state"/>
@@ -10834,11 +10835,11 @@
       <node ref="U11" pin="21" pinfunction="XOUT_21" pintype="output"/>
     </net>
     <net code="99" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_CAM_D+" class="USB_90R">
-      <node ref="U10" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="I/O1_1" pintype="passive"/>
       <node ref="U6" pin="7" pinfunction="DP3_7" pintype="bidirectional"/>
     </net>
     <net code="100" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_CAM_D-" class="USB_90R">
-      <node ref="U10" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="I/O2_3" pintype="passive"/>
       <node ref="U6" pin="6" pinfunction="DM3_6" pintype="bidirectional"/>
     </net>
     <net code="101" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_FT_D+" class="USB_90R">
@@ -10851,21 +10852,39 @@
     </net>
     <net code="103" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_HOST_D+" class="USB_90R">
       <node ref="U6" pin="16" pinfunction="DPU_16" pintype="bidirectional"/>
-      <node ref="U9" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+      <node ref="U9" pin="4" pinfunction="I/O2_4" pintype="passive"/>
     </net>
     <net code="104" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_HOST_D-" class="USB_90R">
       <node ref="U6" pin="15" pinfunction="DMU_15" pintype="bidirectional"/>
-      <node ref="U9" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+      <node ref="U9" pin="6" pinfunction="I/O1_6" pintype="passive"/>
     </net>
-    <net code="105" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_RP_D+" class="USB_90R">
+    <net code="105" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_J1_D+" class="USB_90R">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
+      <node ref="U9" pin="3" pinfunction="I/O2_3" pintype="passive"/>
+    </net>
+    <net code="106" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_J1_D-" class="USB_90R">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
+      <node ref="U9" pin="1" pinfunction="I/O1_1" pintype="passive"/>
+    </net>
+    <net code="107" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_J2_D+" class="USB_90R">
+      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="I/O1_6" pintype="passive"/>
+    </net>
+    <net code="108" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_J2_D-" class="USB_90R">
+      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="I/O2_4" pintype="passive"/>
+    </net>
+    <net code="109" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_RP_D+" class="USB_90R">
       <node ref="R20" pin="1" pintype="passive"/>
       <node ref="U6" pin="9" pinfunction="DP2_9" pintype="bidirectional"/>
     </net>
-    <net code="106" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_RP_D-" class="USB_90R">
+    <net code="110" name="/Power, USB-C Hub, FT232HL &amp; RP2040/USB_RP_D-" class="USB_90R">
       <node ref="R21" pin="1" pintype="passive"/>
       <node ref="U6" pin="8" pinfunction="DM2_8" pintype="bidirectional"/>
     </net>
-    <net code="107" name="GND" class="Power">
+    <net code="111" name="GND" class="Power">
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C10" pin="2" pintype="passive"/>
       <node ref="C101" pin="2" pintype="passive"/>
@@ -11177,48 +11196,30 @@
       <node ref="Y4" pin="2" pinfunction="G_2" pintype="passive"/>
       <node ref="Y4" pin="4" pinfunction="G_4" pintype="passive"/>
     </net>
-    <net code="108" name="Net-(C41-Pad1)" class="Default">
+    <net code="112" name="Net-(C41-Pad1)" class="Default">
       <node ref="C41" pin="1" pintype="passive"/>
       <node ref="R19" pin="1" pintype="passive"/>
       <node ref="Y4" pin="3" pinfunction="3_3" pintype="passive"/>
     </net>
-    <net code="109" name="Net-(D1-A)" class="Default">
+    <net code="113" name="Net-(D1-A)" class="Default">
       <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
     </net>
-    <net code="110" name="Net-(D2-A)" class="Default">
+    <net code="114" name="Net-(D2-A)" class="Default">
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R27" pin="2" pintype="passive"/>
     </net>
-    <net code="111" name="Net-(D3-A)" class="Default">
+    <net code="115" name="Net-(D3-A)" class="Default">
       <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R28" pin="2" pintype="passive"/>
     </net>
-    <net code="112" name="Net-(J1-CC1)" class="Default">
+    <net code="116" name="Net-(J1-CC1)" class="Default">
       <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
       <node ref="R1" pin="1" pintype="passive"/>
     </net>
-    <net code="113" name="Net-(J1-CC2)" class="Default">
+    <net code="117" name="Net-(J1-CC2)" class="Default">
       <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
       <node ref="R2" pin="1" pintype="passive"/>
-    </net>
-    <net code="114" name="Net-(J1-D+-PadA6)" class="Default">
-      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="bidirectional"/>
-      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="bidirectional"/>
-      <node ref="U9" pin="1" pinfunction="I/O1_1" pintype="passive"/>
-    </net>
-    <net code="115" name="Net-(J1-D--PadA7)" class="Default">
-      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="bidirectional"/>
-      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="bidirectional"/>
-      <node ref="U9" pin="3" pinfunction="I/O2_3" pintype="passive"/>
-    </net>
-    <net code="116" name="Net-(J2-Pin_2)" class="Default">
-      <node ref="J2" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
-      <node ref="U10" pin="6" pinfunction="I/O1_6" pintype="passive"/>
-    </net>
-    <net code="117" name="Net-(J2-Pin_3)" class="Default">
-      <node ref="J2" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
-      <node ref="U10" pin="4" pinfunction="I/O2_4" pintype="passive"/>
     </net>
     <net code="118" name="Net-(R23-Pad2)" class="Default">
       <node ref="R23" pin="2" pintype="passive"/>

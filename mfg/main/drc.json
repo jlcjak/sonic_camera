@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-01T10:38:21",
+    "date": "2026-12-02T13:21:31",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -26,12 +26,81 @@
     ],
     "included_severities": [
         "error",
-        "warning",
-        "exclusion"
+        "warning"
     ],
     "kicad_version": "10.99.0",
     "schematic_parity": [],
     "source": "soniccam_main.kicad_pcb",
     "unconnected_items": [],
-    "violations": []
+    "violations": [
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0392 mm)",
+            "items": [
+                {
+                    "description": "Segment of R1 on F.Silkscreen",
+                    "pos": {
+                        "x": 98.13,
+                        "y": 173.353641
+                    },
+                    "uuid": "d1fca9fd-75a1-4b1a-99e4-37a04655e797"
+                },
+                {
+                    "description": "Polygon of U9 on F.Silkscreen",
+                    "pos": {
+                        "x": 98.49,
+                        "y": 173.75
+                    },
+                    "uuid": "e00c79bc-3b9d-4900-8be2-679e36aa5b8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of R22 on F.Silkscreen",
+                    "pos": {
+                        "x": 92.446359,
+                        "y": 151.98
+                    },
+                    "uuid": "50ab7386-c6fe-4a1e-a9ca-81ec21cd3402"
+                },
+                {
+                    "description": "Polygon of U12 on F.Silkscreen",
+                    "pos": {
+                        "x": 93.01,
+                        "y": 152.5
+                    },
+                    "uuid": "5575923e-bb1c-448e-9b40-e7e0112c3615"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0850 mm)",
+            "items": [
+                {
+                    "description": "Segment of C63 on F.Silkscreen",
+                    "pos": {
+                        "x": 99.892164,
+                        "y": 109.56
+                    },
+                    "uuid": "e2bfeb08-6019-4dc7-b0f1-50f6c57bd355"
+                },
+                {
+                    "description": "Segment of U14 on F.Silkscreen",
+                    "pos": {
+                        "x": 97.69,
+                        "y": 109.765
+                    },
+                    "uuid": "f7f8f9f4-fcee-422c-ba2b-4a2038a8229f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
 }

@@ -1,6 +1,6 @@
 # SonicCam-64 — Assembly, Bring-Up & Beamforming Guide
 
-**SonicCam-64** is an open-hardware, single-cable USB-C **64-channel ultrasonic acoustic camera** engineered to match entry-level ~$5,000 commercial acoustic imagers at a **~$100 total electronics + optics BOM** (excluding optional 3D-printed enclosure).
+**SonicCam-64** is an open-hardware, single-cable USB-C **64-channel ultrasonic acoustic camera** with a **~$100 target for electronics and optics**. The first prototype targets acoustic imaging near 40 kHz.
 
 ---
 
@@ -8,12 +8,12 @@
 
 | Parameter | Specification |
 |---|---|
-| **Microphone Array** | 64× Knowles `SPH0641LM4H-1` ultrasonic bottom-port PDM MEMS microphones (100 Hz – 80 kHz, 64.3 dB SNR, ±1 dB sensitivity matching) |
+| **Microphone Array** | 64× Knowles `SPH0641LM4H-1` bottom-port PDM MEMS microphones with characterized ultrasonic response |
 | **Array Topology** | 168 mm flat-to-flat octagonal **Tapered Vogel Spiral** ($\theta_n = n \cdot 137.5078^\circ$, $r_n \propto \sqrt{n}$, 140 mm acoustic aperture, >13 dB peak-to-sidelobe ratio) |
 | **Angular Resolution** | ~14° @ 10 kHz · ~7° @ 20 kHz · **~3.5° @ 40 kHz** (ultrasonic air/vacuum/corona leak detection) |
 | **FPGA Engine** | Intel/Altera Cyclone IV E `EP4CE10E22I7N` (10,320 LEs, 414 kbit M9K RAM, 2× PLLs, EQFP-144) |
-| **Clock Distribution** | `49.152 MHz` master oscillator → FPGA PLL (`3.072 MHz` / `4.8 MHz`) → TI `CDCLVC1108PWR` 1:8 low-skew (<50 ps) clock buffer (`33 Ω` source-terminated branches, 8 mics/branch) |
-| **Host Interface** | Single **USB-C** cable (`FE1.1S` Rev B 4-port USB 2.0 HS hub): **Port 1** `FT232HL` Sync FT245 FIFO (up to 40 MB/s raw 64-ch audio stream) · **Port 2** `RP2040` supervisor + Passive Serial FPGA loader · **Port 3** Coaxial 32×32 mm M12 UVC optical camera (`J2`) |
+| **Clock Distribution** | `49.152 MHz` master oscillator → FPGA → TI `CDCLVC1108PWR` clock buffer with eight `33 Ω` source-terminated branches. The starting PDM clock is `3.072 MHz`. |
+| **Host Interface** | Single **USB-C** cable through `FE1.1S` USB 2.0 high-speed hub. Port 1 streams 64-channel PCM through the `FT232HL` synchronous FIFO, port 2 connects the `RP2040` supervisor and FPGA loader, and port 3 connects the coaxial UVC camera (`J2`). |
 | **Environmental Compensation** | Sensirion `SHT40-AD1B-R2` temperature & humidity sensor (`U13`) for live speed-of-sound $c(T, \text{RH})$ correction in the delay-and-sum beamformer |
 | **PCB Stackup** | 4-layer FR-4, 1.6 mm, matte-black soldermask, ENIG finish, 100% solid unbroken `In1.Cu` GND reference plane (0 tracks), solid `B.Cu` acoustic baffle EMI shield, tented vias, single-sided Top assembly |
 | **Enclosure** | 3-part parametric MJF PA12 matte-black housing: Front Acoustic Baffle (64× chamfered horn apertures + M12 lens collar), Rear Housing Shell (I/O cutouts + 1/4"-20 tripod boss), Detachable Ergonomic Pistol Grip (tripod boss + USB-C strain-relief guide) |
@@ -88,7 +88,7 @@ All 43 unique BOM lines (275 total components) are verified in stock with active
 - **4×** M4 × 12 mm ISO 4762 black-oxide socket-head cap screws (pistol grip → rear shell)
 - **4×** M2 × 10 mm female-female brass hex standoffs + **8×** M2 × 4 mm screws (coaxial 32×32 mm camera → PCB `H9–H12`)
 - **1×** 32×32 mm M12 UVC USB 2.0 camera module (28×28 mm mounting holes, M12 lens barrel Ø 14 mm, 4-pin 1.25 mm USB cable)
-- **1×** Thin closed-cell neoprene / PORON acoustic gasket sheet (0.5 mm thick, punched with Ø 2.0 mm holes at mic ports — optional but maximizes high-frequency phase coherence)
+- **1×** Thin closed-cell neoprene or PORON gasket sheet (0.5 mm thick, with Ø 2.0 mm holes aligned to the PCB bores). Compare its ultrasonic response with direct seating during bring-up.
 - **1×** High-speed USB-C data cable (USB 2.0 HS 480 Mbps rated, ≥ 1.5 A current capacity)
 
 ### 3.2 Tools
@@ -149,7 +149,7 @@ Verify no dead shorts (< 20 Ω) between `GND` and every power rail:
 - `+2.5V` (`U5` pin 5 / `C15`): > 1 kΩ
 
 ### 5.2 First Power-Up & Voltage Verification
-Connect a current-limited 5.0 V USB-C supply (or USB power meter, limit ~500 mA). Expected idle current prior to FPGA configuration: **~95–130 mA**.
+Start on a current-limited 5.0 V bench supply with the camera disconnected. Measure current at power-on and after FPGA configuration, then repeat with the selected camera during enumeration and streaming. Measure attach inrush and the steady-state load before qualifying a host-powered connection.
 - **`D1` (`PWR`, White LED):** Illuminates immediately.
 - Verify regulated rails:
   - `+3V3` (`U2`): **3.30 V ± 2%**
@@ -169,12 +169,13 @@ Run `lsusb -t` (Linux) or Device Manager (Windows). You should immediately see t
 ## 6. Firmware, FPGA Gateware & Beamforming Quickstart
 
 ### Step 1 — One-Time `FT232HL` EEPROM Setup (Sync FT245 FIFO Mode)
-The `FT232HL` (`U7`) requires its attached `93LC56BT` EEPROM (`U8`) to be programmed once so it boots in **245 FIFO** mode (enabling synchronous 60 MHz / 40 MB/s bursts):
+Program the `FT232HL` (`U7`) EEPROM (`U8`, `93LC56BT`) for **245 FIFO** operation:
 1. Connect SonicCam-64 via USB-C and launch FTDI **`FT_PROG`** (Windows) or `ftdi_eeprom` (Linux).
 2. Scan & Parse devices → select `FT232H` (`0403:6014`).
 3. Under **Hardware Specific → Port A → Hardware**, choose **`245 FIFO`**.
 4. Under **Hardware Specific → Port A → Driver**, choose **`D2XX Direct`**.
 5. Set Product Description to `SonicCam-64 Audio` and click **Program**. Power-cycle USB-C.
+6. After enumeration, have the D2XX host application select synchronous FIFO with `FT_SetBitMode` mode `0x40`. Confirm that `FT_CLKOUT` starts at 60 MHz before arming acquisition. [FTDI FIFO Basics](https://ftdichip.com/wp-content/uploads/2020/08/TN_167_FIFO_Basics.pdf)
 
 ### Step 2 — `RP2040` Supervisor & Passive Serial FPGA Loader
 The `RP2040` (`U11`) stores the compiled Cyclone IV E bitstream (`.rbf`, ~368 KB) inside its 16 MB QSPI flash (`U12` `W25Q128JVSIQ`) and boots the FPGA automatically at power-up via **Passive Serial (`MSEL[2:0] = 000`)** — no external JTAG dongle required!
@@ -184,29 +185,28 @@ The `RP2040` (`U11`) stores the compiled Cyclone IV E bitstream (`.rbf`, ~368 KB
   - **FPGA Passive Serial:** `GPIO2 = FPGA_DCLK`, `GPIO3 = FPGA_DATA0`, `GPIO4 = FPGA_nCONFIG`, `GPIO5 = FPGA_nSTATUS`, `GPIO6 = FPGA_CONF_DONE`
   - **FPGA Control SPI:** `GPIO8 = MISO`, `GPIO9 = CS_N`, `GPIO10 = SCK`, `GPIO11 = MOSI` (sets PDM clock divider, decimation ratio `R`, LED status, sync trigger)
   - **Environmental Sensor + Qwiic (`I2C0`):** `GPIO16 = SDA`, `GPIO17 = SCL` → reads `SHT40` (`0x44`) at 1 Hz and reports temperature $T$ & relative humidity $\text{RH}$ over USB CDC serial (`c = 331.3 * sqrt(1 + T / 273.15)` m/s)
-  - **Status LEDs:** `GPIO25 = D2 (RUN, Green)` · `GPIO24 = D3 (ERR, Red)` · `GPIO20 = EXT_TRIG`
+  - **Status LEDs and trigger:** `GPIO18 = D2 (RUN, Green)`, `GPIO19 = D3 (ERR, Red)` and `GPIO20 = EXT_TRIG`.
 
 ### Step 3 — Cyclone IV E (`EP4CE10E22I7N`) Gateware Architecture
-The FPGA design fits comfortably inside ~55% of `EP4CE10` logic elements (leaving headroom for optional on-FPGA FFT/bandpass filtering):
+The FPGA architecture is a starting point for gateware implementation. Use the current schematic netlist to generate Quartus pin assignments and verify fitter utilization and timing on the `EP4CE10E22I7N`.
 1. **Clocking (`ALTPLL`):**
-   - Input: `49.152 MHz` (`Y1` → `CLK1`, Pin 23) + `FT_CLKOUT` `60.000 MHz` (`U7` → `CLK4`, Pin 91).
-   - Output: `FPGA_PDM_CLK_OUT` (Pin 43 `PLL1_OUTp`) = **`3.072 MHz`** (standard mode) or **`4.800 MHz`** (ultra-wideband ultrasonic mode) → drives `U14` (`CDCLVC1108PWR`) → 8 matched clock branches `PDM_CLK0..7` feeding 8 microphones each.
+   - `Y1` feeds `CLK2` on pin 24 at 49.152 MHz. The FTDI's independent 60 MHz FIFO clock feeds `CLK4` on pin 91.
+   - Start at a 50% duty-cycle, **3.072 MHz** `FPGA_PDM_CLK_OUT` on pin 43. The `CDCLVC1108PWR` fans it out to eight branches of eight microphones.
 2. **64-Channel DDR PDM Capture (`32` Data Lines):**
-   - Each net `/PDM_D0` through `/PDM_D31` carries **two** multiplexed microphones: even-numbered `L/R = GND` (valid on `PDM_CLK` rising edge) and odd-numbered `L/R = +3.3VA` (valid on `PDM_CLK` falling edge).
-   - Capture all 32 input pins with dual-edge IOB flip-flops (`ALTDDIO_IN`), yielding 64 synchronized 1-bit PDM streams at `3.072 MHz` (`4.800 MHz`).
-3. **64× 3rd-Order CIC Decimation Filters + DC Blocker:**
-   - **Audio / Broadband Mode (`f_pdm = 3.072 MHz`, `R = 64`):** `48.0 kS/s` × 64 ch × 16-bit = **6.14 MB/s** (20 Hz – 22 kHz).
-   - **Ultrasonic Standard Mode (`f_pdm = 3.072 MHz`, `R = 32`):** `96.0 kS/s` × 64 ch × 16-bit = **12.29 MB/s** (100 Hz – 45 kHz).
-   - **Ultrasonic Max Mode (`f_pdm = 4.800 MHz`, `R = 25`):** `192.0 kS/s` × 64 ch × 16-bit = **24.58 MB/s** (100 Hz – 80 kHz, well within `FT232HL` 40 MB/s Sync FT245 ceiling!).
+   - Each net `/PDM_D0` through `/PDM_D31` carries two microphones. `MK1`, `MK3`, and the other odd refs have `SEL = GND` and latch on the rising edge. Even refs have `SEL = +3.3VA` and latch on the falling edge. Preserve `MK1…MK64` order in the emitted samples.
+   - Capture both edges with timed inputs such as `ALTDDIO_IN`. Account for the mic data-valid delay, fanout-buffer delay, board round trip and the half-period offset between the two edge groups.
+3. **PDM decimation and anti-alias filtering**
+   - For the first ultrasonic mode, decimate 3.072 MHz to 192 kS/s with a CIC and use a compensating anti-alias FIR before converting to 96 kS/s. A direct 3rd-order CIC to 96 kS/s attenuates 40 kHz by about 7.9 dB and provides weak rejection of energy that folds into the imaging band.
+   - With the 132-byte frame below the USB payload rates are **6.34 MB/s** at 48 kS/s, **12.67 MB/s** at 96 kS/s and **25.34 MB/s** at 192 kS/s. Treat 192 kS/s and the usable upper acoustic band as prototype measurements.
 4. **Sync FT245 FIFO Framing (`FT_D[7:0]`, `FT_TXE_N`, `FT_WR_N`, `FT_OE_N`, `FT_RD_N`, `FT_SIWU_N`):**
    - Cross from the `PDM_CLK` domain into the `60 MHz` `FT_CLKOUT` domain via a dual-clock M9K FIFO (`DCFIFO`).
-   - Emit 132-byte frames: `[0xAA, 0x55, seq_lo, seq_hi, ch0_lo, ch0_hi, ..., ch63_lo, ch63_hi]` whenever `FT_TXE_N == 0`.
+   - Emit 132-byte frames `[0xAA, 0x55, seq_lo, seq_hi, ch0_lo, ch0_hi, ..., ch63_lo, ch63_hi]` while `FT_TXE_N == 0`. Count FIFO overruns and check sequence continuity under concurrent video capture. The FPGA's entire 414 Kbit memory could buffer only about 4 ms at 96 kS/s, and the actual FIFO will be smaller.
 
 ### Step 4 — Real-Time Host Acoustic Beamforming with Python & Acoular
 The exact 64-microphone physical coordinates are pre-exported in Acoular XML format at [soniccam64_acoular_micgeom.xml](./soniccam64_acoular_micgeom.xml).
 
 ```bash
-pip install acoular pyftdi opencv-python numpy scipy
+pip install acoular opencv-python numpy scipy
 ```
 
 Minimal real-time Delay-and-Sum / Functional Beamforming pipeline (with live `SHT40` speed-of-sound update and optical overlay):
@@ -229,16 +229,18 @@ st = ac.SteeringVector(grid=rg, mics=mg, env=env, steer_type="true location")
 # 4. Feed buffered 64-ch int16 frame block (shape: N_samples x 64, fs = 96000 or 192000 Hz)
 # ts = ac.TimeSamples(data=pcm_block, sample_freq=96000.0)
 # ps = ac.PowerSpectra(time_data=ts, block_size=512, window="Hanning")
-# bb = ac.BeamformerBase(freq_data=ps, steer=st)          # Fast real-time (>30 FPS)
+# bb = ac.BeamformerBase(freq_data=ps, steer=st)
 # # Or ac.BeamformerCleanSC(freq_data=ps, steer=st)       # High-res sidelobe removal!
-# map_db = ac.L_p(bb.synthetic(f=40000.0, num=3))         # 40 kHz 1/3-octave leak map!
+# map_db = ac.L_p(bb.synthetic(f=40000.0, num=0))         # Single FFT bin for first tone test
 ```
 
-Overlay `map_db` (thresholded to top 10–12 dB dynamic range with a `COLORMAP_INFERNO` alpha blend) directly onto frames captured from the coaxial M12 UVC camera (`cv2.VideoCapture`) for instant real-time acoustic imaging!
+Calibrate the optical lens intrinsics and the camera-to-array transform, then project the acoustic grid onto the camera image. Timestamp both streams and measure end-to-end update rate with the selected host and camera mode.
 
 ---
 
 ## 7. Design Verification & Reference Files
+
+The linked manufacturing artifacts and check reports are generated from the current layout by [`mfg/main/export.sh`](../mfg/main/export.sh): 0 ERC findings, 0 DRC errors, 0 unconnected pads and 0 schematic-parity mismatches (3 cosmetic silkscreen-overlap warnings remain).
 
 - **KiCad Project:** [soniccam_main.kicad_pro](../boards/main/soniccam_main.kicad_pro)
 - **Schematics (4 sheets, 0 ERC):** [soniccam_main_schematic.pdf](../mfg/main/soniccam_main_schematic.pdf)
@@ -248,3 +250,16 @@ Overlay `map_db` (thresholded to top 10–12 dB dynamic range with a `COLORMAP_I
 - **ERC / DRC Reports:** [soniccam_main-erc.rpt](../mfg/main/soniccam_main-erc.rpt) · [soniccam_main-drc.rpt](../mfg/main/soniccam_main-drc.rpt)
 - **Array PSF Simulation Plot:** [array_psf_simulation.png](./array_psf_simulation.png)
 - **Acoular Geometry XML:** [soniccam64_acoular_micgeom.xml](./soniccam64_acoular_micgeom.xml)
+
+## 8. Feasibility and Prototype Checks
+
+The array should resolve a strong isolated ultrasonic source near 40 kHz. A uniform-weight far-field calculation using the 64 coordinates in the XML and a sound speed of 343 m/s gives a broadside main lobe of **3.0° × 3.7°** at 40 kHz, or roughly **10 × 13 cm at 2 m**. The largest response outside a 3.7° cone in a ±45° scan is about **−8.5 dB**. A 36–44 kHz power average improves this to about −8.9 dB in that idealized calculation. Weak secondary sources may be masked by stronger ones. Use spherical steering at short working distances and measure source localization, usable dynamic range and acoustic sensitivity before comparing the camera to commercial units.
+
+- **Acoustic path.** The 64 baffle throats and the Acoular XML coordinates align with the 0.60 mm PCB bores using the camera bore and mounting holes as the mechanical datum. The 1.6 mm PCB bore and 5 mm baffle will affect each microphone's amplitude and phase. Compare bare PCB, baffle and baffle with gasket using the same swept ultrasonic source. Characterize at least the 36–42 kHz band across all channels. The microphone's specified audio-band SNR and sensitivity matching apply under different test conditions. [Knowles mic datasheet](https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SPH0641LM4H-1.pdf), [Knowles acoustic-path design guide](https://www.knowles.com/docs/default-source/default-document-library/sisonic-design-guide.pdf)
+- **PDM timing.** At 50% duty cycle, 3.072 MHz gives a 162.8 ns half-period and about 63 ns of gross margin against the 100 ns datasheet data-valid limit. At 4.8 MHz the corresponding margin falls to about 4 ns before PCB flight time, loading, duty-cycle error and FPGA setup are included. Scope near and far microphone clock/data pairs and close FPGA input timing before increasing the PDM rate. [Knowles mic datasheet](https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SPH0641LM4H-1.pdf), [TI fanout buffer datasheet](https://www.ti.com/lit/ds/symlink/cdclvc1108.pdf)
+- **FPGA filter budget.** A modeled 63-tap symmetric half-band FIR with quantized coefficients at 192 kS/s has less than 0.02 dB ripple through 42 kHz and at least 61 dB rejection from 54 to 96 kHz. The sparse symmetric form costs 17 products per 96 kS/s sample, about 105 million products/s across the array. That arithmetic rate is plausible with the FPGA's 23 hardware multipliers and shared filter state. The preceding CIC sets the rejection of aliases from above 96 kHz, so verify the complete cascade against captured PDM noise and confirm timing and memory usage in Quartus. [Cyclone IV E device resources](https://www.altera.com/products/fpga/cyclone-iv/e)
+- **USB signal integrity.** The revised host USB pair is connected in both plug orientations. It uses layer transitions and has sections where the two traces take separate paths. Validate 480 Mb/s enumeration and sustained transfer on the prototype across cable orientations.
+- **USB throughput.** Use compressed UVC video such as MJPEG during first tests. 1080p30 YUY2 alone requires about 124 MB/s, which exceeds even the USB 2.0 raw link rate. A 40 MB/s FTDI headline rate is a ceiling for one function. Measure several minutes of simultaneous audio and video on the intended host, count sequence gaps and log FIFO overruns. [FTDI FT232HL](https://ftdichip.com/products/ft232hl/)
+- **USB power.** The hub's `BUSJ` pin is high for self-powered mode while camera VBUS and the board regulators are fed from host VBUS. It also exposes about 41 µF of nominal board input capacitance directly to VBUS before the camera. The two CC pull-downs establish attachment. Qualify USB current and attach inrush on the actual source and camera before relying on host power. A general-purpose revision needs an accurate hub power configuration and controlled load/inrush. [Terminus FE1.1s datasheet](https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2025/08/C6776948.pdf), [USB Type-C power specification](https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf)
+
+For the first imaging trial, use a stationary 40 kHz source at a surveyed point around 1–2 m away, with 64 live channels and 96 kS/s capture. Verify a stable peak within one simulated main-lobe width, then move the source to several positions and repeat with a second source. Repeat with the selected UVC mode enabled to check timing, overlay and data continuity together.

@@ -8650,6 +8650,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 78.74) (xy 71.12 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b00345f-c10e-465a-8b24-3824d9c41275")
+	)
+	(wire
+		(pts
 			(xy 279.4 274.32) (xy 279.4 276.86)
 		)
 		(stroke
@@ -8911,6 +8921,16 @@
 			(type default)
 		)
 		(uuid "1c33d0fa-8d77-43fb-8017-8a31cb8c6538")
+	)
+	(wire
+		(pts
+			(xy 101.6 160.02) (xy 111.76 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cfa8b5a-9d95-4571-955c-50df74f22c63")
 	)
 	(wire
 		(pts
@@ -9214,6 +9234,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 162.56) (xy 111.76 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fb7c325-5d2a-45f7-b58a-c7bbbc51edd8")
+	)
+	(wire
+		(pts
 			(xy 81.28 38.1) (xy 81.28 40.64)
 		)
 		(stroke
@@ -9257,17 +9287,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 78.74) (xy 91.44 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 140 70 1)
-		)
-		(uuid "3094071b-da5f-4fce-94bf-0cd2431afb14")
-	)
-	(wire
-		(pts
 			(xy 502.92 342.9) (xy 502.92 350.52)
 		)
 		(stroke
@@ -9308,6 +9327,16 @@
 			(color 200 35 35 1)
 		)
 		(uuid "332a7f9d-d59a-452d-a480-a642c7ede310")
+	)
+	(wire
+		(pts
+			(xy 144.78 162.56) (xy 154.94 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33f31487-10d0-41a6-8dcc-4048002ebed4")
 	)
 	(wire
 		(pts
@@ -9866,6 +9895,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 160.02) (xy 154.94 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e9e87f0-254d-4b14-8fd4-15ed0c29ec06")
+	)
+	(wire
+		(pts
 			(xy 342.9 345.44) (xy 327.66 345.44)
 		)
 		(stroke
@@ -10087,6 +10126,16 @@
 			(type default)
 		)
 		(uuid "5b95652c-3b19-4fd6-a5ab-a9710dfd33af")
+	)
+	(wire
+		(pts
+			(xy 81.28 76.2) (xy 91.44 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf7c87e-bfb0-407f-861c-745b6bab0862")
 	)
 	(wire
 		(pts
@@ -10390,17 +10439,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 76.2) (xy 91.44 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 140 70 1)
-		)
-		(uuid "69a8ee51-1205-4f79-a0f5-6cf76d002556")
-	)
-	(wire
-		(pts
 			(xy 340.36 160.02) (xy 340.36 165.1)
 		)
 		(stroke
@@ -10589,6 +10627,16 @@
 			(color 125 45 175 1)
 		)
 		(uuid "735d2394-91d6-40fe-8b58-21926cd74af9")
+	)
+	(wire
+		(pts
+			(xy 81.28 78.74) (xy 91.44 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7360e839-71c8-4d3a-9119-d6ee36373664")
 	)
 	(wire
 		(pts
@@ -11131,17 +11179,6 @@
 			(type default)
 		)
 		(uuid "9031581d-0c8e-462e-b3a9-1c0fae8b4bfa")
-	)
-	(wire
-		(pts
-			(xy 101.6 160.02) (xy 154.94 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 140 70 1)
-		)
-		(uuid "904a397c-fbaf-402d-a9c9-021963809d13")
 	)
 	(wire
 		(pts
@@ -11959,6 +11996,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 76.2) (xy 71.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72a1f83-9c7e-4f10-85b5-297466546bdf")
+	)
+	(wire
+		(pts
 			(xy 561.34 299.72) (xy 561.34 325.12)
 		)
 		(stroke
@@ -12605,17 +12652,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 162.56) (xy 154.94 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 0 140 70 1)
-		)
-		(uuid "f7b9ee05-84f9-4783-8d36-992c92c1fedb")
-	)
-	(wire
-		(pts
 			(xy 360.68 119.38) (xy 383.54 119.38)
 		)
 		(stroke
@@ -12713,6 +12749,16 @@
 		)
 		(uuid "fe9271df-c3ed-47b7-be4c-733dd167fad0")
 	)
+	(label "USB_J1_D-"
+		(at 71.12 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "029980f4-f533-4d89-949f-a8d08025bd20")
+	)
 	(label "FT_RESET_N"
 		(at 302.26 109.22 180)
 		(effects
@@ -12757,6 +12803,16 @@
 		)
 		(uuid "0a889955-c8d6-4dd9-a145-774d4dd8f346")
 	)
+	(label "USB_J2_D-"
+		(at 144.78 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b60a042-c235-435a-8d9b-38337cd17e9a")
+	)
 	(label "FT_RESET_N"
 		(at 236.22 119.38 0)
 		(effects
@@ -12789,6 +12845,16 @@
 			(justify left bottom)
 		)
 		(uuid "1eae10ad-a719-469c-8ea2-6ed6a2135d04")
+	)
+	(label "USB_J2_D+"
+		(at 111.76 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2018fc4c-773b-41a3-824f-c614d0b4d0ee")
 	)
 	(label "QSPI_SD2"
 		(at 243.84 320.04 180)
@@ -12834,6 +12900,16 @@
 		)
 		(uuid "267706ad-ea0a-491b-b1d6-652f36edc3b3")
 	)
+	(label "USB_J1_D-"
+		(at 81.28 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "27afacef-3a61-4dc6-9f5b-04678c818065")
+	)
 	(label "EE_CS"
 		(at 228.6 190.5 180)
 		(effects
@@ -12867,7 +12943,7 @@
 		)
 		(uuid "32956759-a1a6-4f15-888e-091047c2b1d6")
 	)
-	(label "USB_CAM_D-"
+	(label "USB_CAM_D+"
 		(at 76.2 160.02 180)
 		(effects
 			(font
@@ -12889,7 +12965,17 @@
 		)
 		(uuid "3e006602-6e09-445d-93c9-9c33b68a1830")
 	)
-	(label "USB_HOST_D+"
+	(label "USB_J1_D+"
+		(at 81.28 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ea88cf5-4d95-4c4d-a9d1-45449038edf8")
+	)
+	(label "USB_HOST_D-"
 		(at 111.76 76.2 0)
 		(effects
 			(font
@@ -13065,7 +13151,7 @@
 		)
 		(uuid "769e1979-179e-4432-b452-99732cf669f3")
 	)
-	(label "USB_HOST_D-"
+	(label "USB_HOST_D+"
 		(at 111.76 78.74 0)
 		(effects
 			(font
@@ -13086,6 +13172,16 @@
 			(justify left bottom)
 		)
 		(uuid "7cce41e2-dbd8-455b-8268-bbda46a08848")
+	)
+	(label "USB_J1_D+"
+		(at 71.12 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c7a5a1f-a2d0-4ae3-b008-8ab31c58d47c")
 	)
 	(label "EE_CS"
 		(at 302.26 119.38 180)
@@ -13219,6 +13315,16 @@
 		)
 		(uuid "c8bfc54b-a414-4a1e-ae31-7534571b8880")
 	)
+	(label "USB_J2_D+"
+		(at 144.78 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd79dc89-96e8-4a26-9325-efbe47e8fccc")
+	)
 	(label "USB_FT_D+"
 		(at 198.12 53.34 0)
 		(effects
@@ -13229,6 +13335,16 @@
 			(justify left bottom)
 		)
 		(uuid "cf73bb93-6e8b-474e-8aab-d1c1a2d9afe0")
+	)
+	(label "USB_J2_D-"
+		(at 111.76 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0549dd4-93d7-4db6-9a80-1de9daf1c09c")
 	)
 	(label "USB_FT_D-"
 		(at 302.26 101.6 180)
@@ -13241,7 +13357,7 @@
 		)
 		(uuid "da2359b8-5a56-46a5-b68d-3fe6d2ff3ce3")
 	)
-	(label "USB_CAM_D+"
+	(label "USB_CAM_D-"
 		(at 76.2 162.56 180)
 		(effects
 			(font
