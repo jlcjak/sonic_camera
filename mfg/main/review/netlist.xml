@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>boards/main/soniccam_main.kicad_sch</source>
-    <date>2026-12-02T13:21:35</date>
+    <date>2026-12-02T23:47:24</date>
     <tool>Eeschema 10.99.0-bp.12.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -10764,7 +10764,6 @@
       <node ref="U8" pin="5" pinfunction="CS_5" pintype="input"/>
     </net>
     <net code="84" name="/Power, USB-C Hub, FT232HL &amp; RP2040/EE_DATA" class="Default">
-      <node ref="R16" pin="2" pintype="passive"/>
       <node ref="R17" pin="2" pintype="passive"/>
       <node ref="U7" pin="43" pinfunction="EEDATA_43" pintype="bidirectional"/>
       <node ref="U8" pin="3" pinfunction="DI_3" pintype="input"/>
@@ -11310,6 +11309,7 @@
       <node ref="Y3" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="138" name="Net-(U8-DO)" class="Default">
+      <node ref="R16" pin="2" pintype="passive"/>
       <node ref="R17" pin="1" pintype="passive"/>
       <node ref="U8" pin="1" pinfunction="DO_1" pintype="tri_state"/>
     </net>
