@@ -111,28 +111,63 @@ All 43 unique BOM lines (275 total components) are verified in stock with active
    - Press **1× 1/4"-20 × 8.0 mm** tripod insert flush into the Ø 8.0 mm bore on the bottom pommel base.
 4. Let all inserts cool completely for 3 minutes before threading screws.
 
-### Step 2 — Mount & Focus the Coaxial M12 UVC Camera Module
-1. Install **4× M2 × 10 mm** standoffs onto the **rear (`F.Cu`)** side of the PCB at mounting holes `H9`, `H10`, `H11`, `H12` (28 × 28 mm square around the central Ø 15 mm lens cutout) using 4× M2 × 4 mm screws inserted from the front (`B.Cu`) side.
-   - *Clearance check:* Ensure the M2 screw heads on `B.Cu` are low-profile (≤ 1.3 mm) or countersunk/wafer-head so the PCB seats flat against the `front_baffle`!
-2. Align the 32×32 mm camera board so its M12 lens barrel passes **through the central Ø 15 mm PCB cutout** facing forward (`-Z`), and secure it to the four M2 standoffs with 4× M2 × 4 mm screws.
-3. Verify the 4-pin 1.25 mm GH cable pinout against **`J2` (`CAM USB`)** BEFORE plugging in:
-   - **Pin 1:** `+5V` (VBUS)
-   - **Pin 2:** `D−` (`HUB_DM3`)
-   - **Pin 3:** `D+` (`HUB_DP3`)
-   - **Pin 4:** `GND`
-   - *(Warning: cheap camera modules occasionally swap `D+`/`D−` or reverse `5V`/`GND` — always verify with a continuity meter before first power-up!)*
-4. Plug the camera cable into `J2`, connect USB-C to a PC, open a webcam viewer, and twist the M12 lens until objects at **1.0 m – 3.0 m** are razor-sharp. Lock the lens collar ring (or add a tiny dab of removable threadlocker).
+### Step 2 — Wire & Mount the Coaxial M12 UVC Camera Module
 
-### Step 3 — Acoustic Sealing & Front Baffle Installation
-1. Inspect the front (`B.Cu`) matte-black side of the PCB: confirm all 64 MEMS acoustic holes (`0.60 mm` NPTH) are completely clear of flux residue or dust.
-   - **Never use ultrasonic bath cleaning or compressed air directly into MEMS microphone ports!** (High-pressure air jets can rupture the MEMS diaphragm.)
-2. Lay `front_baffle` face-down on a soft mat. *(Optional: place a 0.5 mm closed-cell foam acoustic gasket with punched apertures into the PCB pocket for zero air gap between the baffle horns and the PCB.)*
-3. Drop the populated PCB (with coaxial camera mounted) into `front_baffle`'s recessed octagonal pocket (`B.Cu` resting flush against `z = 0.0`), aligning the bottom-center USB-C receptacle with the lower lip relief notch and centering the M12 lens cleanly inside the Ø 16 mm front lens bezel collar.
+Most off-the-shelf 32×32 mm M12 USB 2.0 UVC camera boards (such as the **Innomaker `U20CAM-1080p-S1`**, `0c45:6366` OV2710/Microdia module tested on our prototype) ship with a **5-pin 2.0 mm JST-PH** (or 4-pin 2.0 mm) header, whereas the SonicCam-64 mainboard **`J2`** uses a compact **4-pin 1.25 mm JST-GH** (`WAFER-GH1.25-4PWB`) header.
 
-### Step 4 — Close Rear Shell & Attach Pistol Grip
-1. Lower `rear_shell` over the electronics side of the PCB, guiding the bottom-flat cutouts neatly over `J1` (USB-C), `J3` (Qwiic), `SW1/SW2` (`BOOTSEL`/`RESET`), `D1–D3` (LEDs), and `U13` (`SHT40` vents).
-2. Flip the assembly gently and install all **8× M3 × 12 mm ISO 10642 black countersunk screws** through `front_baffle` → PCB `H1–H8` → `rear_shell` brass inserts. Tighten in a star/crisscross pattern to **0.4 N·m** (snug, flush with the front face).
-3. *(Optional Handheld Configuration):* Align `pistol_grip`'s Ø 56 mm flange against `rear_shell`'s rear mounting pad and secure with **4× M4 × 12 mm ISO 4762 socket-head cap screws** (straight-in 3 mm hex key access). Route your USB-C cable from `J1` through the tubular strain-relief eyelet on the lower front of the grip.
+You have **two clean options** to connect the camera to `J2`:
+
+#### Option A — Custom Adapter Cable (No Soldering)
+Order or crimp a short (~5–8 cm) **5-pin JST-PH 2.0 mm → 4-pin JST-GH 1.25 mm** USB cable (or 4-pin JST-PH → 4-pin JST-GH depending on your camera module). Both boards use the **exact same `+5V, D−, D+, GND` pin sequence**, so the 4 wires map **1:1 straight across with no crossovers** (leave the camera's 5th `G`/shield pin unconnected, or tie it to Pin 4 `GND`). Twist the `D+` and `D−` pair lightly together for clean 480 Mbps High-Speed USB.
+
+#### Option B — Direct Hardwiring (Desoldering Both Connectors)
+If you don't have a matching adapter cable handy, you can desolder the white plastic headers from both the camera module and `J2` on the mainboard and solder 4 short wires directly pad-to-pad (this is how the verified prototype was assembled):
+
+1. **Identify the Camera Module Pinout** *(verified on Innomaker `U20CAM-1080p-S1`; always double-check silkscreen on your module)*:
+   - Look at the **lens side** of the camera PCB — the white silkscreen next to the 5 through-hole connector pins reads **`V  M  P  G  G`**:
+     - **`V`** = `+5V` (VBUS — closest to the corner mounting hole & power inductor on the back)
+     - **`M`** = `D−` (USB Data Minus)
+     - **`P`** = `D+` (USB Data Plus)
+     - **`G`** = `GND`
+     - **`G`** = `GND` / Shield (optional — leave unconnected or bridge to the adjacent `G` pin)
+   - Holding the **back (connector) side** with the 5-pin socket at the **top-right**, pins from **TOP → BOTTOM** are `V (+5V)`, `M (D−)`, `P (D+)`, `G (GND)`, `G (GND)`.
+
+2. **Identify the SonicCam Mainboard `J2` Pinout**:
+   - Hold the mainboard looking at the **electronics side (`F.Cu`)** with **USB-C (`J1`) at the BOTTOM** (`U1` FPGA is to the left of `J2`, and `U10` ESD IC is directly below `J2`).
+   - Looking at the **4 signal pads along the bottom edge of `J2`**, going **LEFT → RIGHT**:
+
+| `J2` Pad (LEFT → RIGHT, `J1` at bottom) | SonicCam `J2` Net | Connect to Camera Pin |
+|---|---|---|
+| **Leftmost** (Pin 4, closest to `U1` FPGA) | **`GND`** | **`G`** (4th pin from `V`) |
+| **2nd from left** (Pin 3) | **`D+`** (`USB_J2_D+`) | **`P`** (3rd pin from `V`) |
+| **2nd from right** (Pin 2) | **`D−`** (`USB_J2_D−`) | **`M`** (2nd pin from `V`) |
+| **Rightmost** (Pin 1, closest to right PCB edge) | **`+5V`** | **`V`** (closest to corner hole & inductor) |
+
+   - *(Reading `J2` **RIGHT → LEFT** is literally **`+5V, D−, D+, GND`**, matching **`V, M, P, G`** straight across with zero wire crossings!)*
+   - **Easy GND pad tip:** `J2`'s two large metal side mounting tabs are also connected to **`GND`**, making the left mounting tab an easy, mechanically rugged GND solder point if Pin 4 is tight.
+   - **USB 2.0 HS signal integrity:** Keep the 4 wires short (a few cm) and lightly **twist `D+` and `D−` together** so 480 Mbps MJPEG video enumerates reliably alongside the `FT232HL` audio stream.
+   - **Mandatory 10-second multimeter check before first power-up:** Confirm `J2` leftmost pad (`GND`) beeps to `J1` USB-C metal shield, and verify **`+5V` (`V`) is NOT shorted to `GND`**.
+
+3. **Mount & Focus the Camera:**
+   - **With the full MJF/FDM housing (`mech/`):** Install **4× M2 × 10 mm** standoffs onto the rear (`F.Cu`) side of the PCB at `H9–H12` (28 × 28 mm square around the central Ø 15 mm lens cutout) using low-profile (≤ 1.3 mm) M2 × 4 mm screws from `B.Cu`, pass the M12 lens barrel forward through the Ø 15 mm cutout, and secure the camera board to the standoffs.
+   - **With the slim FDM case (`mech/fdm_case/`):** Print `mech/fdm_case/cam_mount_print.stl` (or `cam_mount.step`) to hold the 32×32 mm camera board centered behind the Ø 15 mm lens bore, keeping the front acoustic PCB face completely open.
+   - Plug USB-C into a host PC, open a webcam viewer (select **MJPEG** `1280×720` or `640×480`), and twist the M12 lens until objects at **1.0 m – 3.0 m** are sharp, then lock the focus ring.
+
+### Step 3 — Mechanical Enclosure Assembly (Two Options)
+
+#### Option A — Fast 3-Part Open-Front FDM Slim Case (`mech/fdm_case/`)
+Designed to print in a single plate (~3.7 h, ~173 g PLA/PETG, no supports, no brass heat-set inserts):
+- **Printed parts:** `mech/fdm_case/back.stl` (rear vented shell), `clip.stl` (removable PCB edge clamp), `grip.stl` (detachable centered handle), and `cam_mount_print.stl` (coaxial camera mount).
+- **Hardware:** `6× M3 × 12 mm` socket-head screws + `6× DIN 934 M3` hex nuts (2× for the edge clamp, 4× to lock the twin-hook handle).
+- **Assembly:**
+  1. Slide 4× M3 hex nuts into the rear handle lock tracks and 2× M3 hex nuts into the outboard edge-clamp pockets.
+  2. Seat the PCB (`B.Cu` front acoustic face left completely open — zero acoustic waveguide distortion!) under the fixed retention lips of `back`, then fasten `clip` with 2× M3×12 screws.
+  3. Hook `grip` onto the rear receivers, slide sideways to engage the hooks, and lock in place with 4× M3×12 screws.
+
+#### Option B — Full 3-Part MJF PA12 / FDM Enclosure (`mech/`)
+1. **Install brass heat-set inserts** (225 °C PA12 / 205 °C PETG): 8× M3×5.7 mm in `rear_shell` perimeter standoffs (`H1–H8`), 4× M4×6 mm in the rear grip flange, and 1/4"-20 inserts in the tripod bosses.
+2. **Inspect front (`B.Cu`) mic ports:** Confirm all 64 MEMS acoustic holes (`0.60 mm` NPTH) are clear of flux or dust (**never use ultrasonic bath cleaning or compressed air directly into MEMS ports!**).
+3. **Assemble:** Drop the populated PCB into `front_baffle` (optionally with a 0.5 mm closed-cell foam gasket), lower `rear_shell` over the electronics, fasten the **8× M3 × 12 mm ISO 10642** countersunk screws in a star pattern (~0.4 N·m), and attach `pistol_grip` with **4× M4 × 12 mm** socket-head cap screws.
 
 ---
 
@@ -166,75 +201,63 @@ Run `lsusb -t` (Linux) or Device Manager (Windows). You should immediately see t
 
 ---
 
-## 6. Firmware, FPGA Gateware & Beamforming Quickstart
+## 6. Firmware, FPGA Gateware & Live Software Bring-Up
 
-### Step 1 — One-Time `FT232HL` EEPROM Setup (Sync FT245 FIFO Mode)
-Program the `FT232HL` (`U7`) EEPROM (`U8`, `93LC56BT`) for **245 FIFO** operation:
-1. Connect SonicCam-64 via USB-C and launch FTDI **`FT_PROG`** (Windows) or `ftdi_eeprom` (Linux).
-2. Scan & Parse devices → select `FT232H` (`0403:6014`).
-3. Under **Hardware Specific → Port A → Hardware**, choose **`245 FIFO`**.
-4. Under **Hardware Specific → Port A → Driver**, choose **`D2XX Direct`**.
-5. Set Product Description to `SonicCam-64 Audio` and click **Program**. Power-cycle USB-C.
-6. After enumeration, have the D2XX host application select synchronous FIFO with `FT_SetBitMode` mode `0x40`. Confirm that `FT_CLKOUT` starts at 60 MHz before arming acquisition. [FTDI FIFO Basics](https://ftdichip.com/wp-content/uploads/2020/08/TN_167_FIFO_Basics.pdf)
+All firmware, compiled FPGA gateware, host tools, and the standalone Android USB-OTG app are included in this repository and verified on assembled hardware.
 
-### Step 2 — `RP2040` Supervisor & Passive Serial FPGA Loader
-The `RP2040` (`U11`) stores the compiled Cyclone IV E bitstream (`.rbf`, ~368 KB) inside its 16 MB QSPI flash (`U12` `W25Q128JVSIQ`) and boots the FPGA automatically at power-up via **Passive Serial (`MSEL[2:0] = 000`)** — no external JTAG dongle required!
+### Step 1 — Flash `RP2040` Supervisor & FPGA Bitstream (`soniccam.rbf`)
+The `RP2040` (`U11`) stores the compiled Cyclone IV E bitstream ([fpga/output_files/soniccam.rbf](../fpga/output_files/soniccam.rbf), `368 KB`) in its 16 MB QSPI flash (`U12`) and boots the FPGA automatically on every power-up via **8 MHz PIO Passive Serial (`MSEL[2:0] = 000`)** — no external JTAG programmer needed!
 
-- **Entering Bootloader Mode:** Hold `SW1` (`BOOTSEL`) through the bottom pinhole, tap `SW2` (`RESET`), release `SW1`. Drag-and-drop your `.uf2` firmware onto the mounted `RPI-RP2` drive.
+1. **Flash MicroPython:** On a blank board, `RP2040` enumerates automatically as a `RPI-RP2` USB drive (or hold `SW1` `BOOTSEL`, tap `SW2` `RESET`, release `SW1`). Copy the official RP2040 MicroPython `.uf2` (`RPI_PICO-*.uf2`) onto `RPI-RP2`.
+2. **Upload supervisor & FPGA bitstream:**
+   ```bash
+   mpremote connect /dev/ttyACM0 fs cp fw/rp2040/main.py :main.py
+   mpremote connect /dev/ttyACM0 fs cp fpga/output_files/soniccam.rbf :soniccam.rbf
+   mpremote connect /dev/ttyACM0 exec "import main, json; print(json.dumps(main.load_fpga())); print(json.dumps(main.get_status()))"
+   ```
+   - Green LED (`D2`) lights solid when `CONF_DONE = true` and FPGA SPI magic `0x5C64` responds.
+   - Verify `"alive_count": 64` (`0xFFFFFFFFFFFFFFFF`) and live `SHT40` temperature/humidity/speed of sound!
 - **`RP2040` Pin Map (verified against schematic):**
   - **FPGA Passive Serial:** `GPIO2 = FPGA_DCLK`, `GPIO3 = FPGA_DATA0`, `GPIO4 = FPGA_nCONFIG`, `GPIO5 = FPGA_nSTATUS`, `GPIO6 = FPGA_CONF_DONE`
-  - **FPGA Control SPI:** `GPIO8 = MISO`, `GPIO9 = CS_N`, `GPIO10 = SCK`, `GPIO11 = MOSI` (sets PDM clock divider, decimation ratio `R`, LED status, sync trigger)
-  - **Environmental Sensor + Qwiic (`I2C0`):** `GPIO16 = SDA`, `GPIO17 = SCL` → reads `SHT40` (`0x44`) at 1 Hz and reports temperature $T$ & relative humidity $\text{RH}$ over USB CDC serial (`c = 331.3 * sqrt(1 + T / 273.15)` m/s)
-  - **Status LEDs and trigger:** `GPIO18 = D2 (RUN, Green)`, `GPIO19 = D3 (ERR, Red)` and `GPIO20 = EXT_TRIG`.
+  - **FPGA Control SPI:** `GPIO8 = MISO`, `GPIO9 = CS_N`, `GPIO10 = SCK`, `GPIO11 = MOSI`
+  - **FT232H & Clock Control:** `GPIO12 = FT_RESET_N` (active-LOW), `GPIO13 = CLK_BUF_EN` (active-HIGH)
+  - **Environmental Sensor + Qwiic (`I2C0`):** `GPIO16 = SDA`, `GPIO17 = SCL` (`SHT40` at `0x44`)
+  - **Status LEDs & Trigger:** `GPIO18 = D2 (Green)`, `GPIO19 = D3 (Red)`, `GPIO20 = EXT_TRIG`
 
-### Step 3 — Cyclone IV E (`EP4CE10E22I7N`) Gateware Architecture
-The FPGA architecture is a starting point for gateware implementation. Use the current schematic netlist to generate Quartus pin assignments and verify fitter utilization and timing on the `EP4CE10E22I7N`.
-1. **Clocking (`ALTPLL`):**
-   - `Y1` feeds `CLK2` on pin 24 at 49.152 MHz. The FTDI's independent 60 MHz FIFO clock feeds `CLK4` on pin 91.
-   - Start at a 50% duty-cycle, **3.072 MHz** `FPGA_PDM_CLK_OUT` on pin 43. The `CDCLVC1108PWR` fans it out to eight branches of eight microphones.
-2. **64-Channel DDR PDM Capture (`32` Data Lines):**
-   - Each net `/PDM_D0` through `/PDM_D31` carries two microphones. `MK1`, `MK3`, and the other odd refs have `SEL = GND` and latch on the rising edge. Even refs have `SEL = +3.3VA` and latch on the falling edge. Preserve `MK1…MK64` order in the emitted samples.
-   - Capture both edges with timed inputs such as `ALTDDIO_IN`. Account for the mic data-valid delay, fanout-buffer delay, board round trip and the half-period offset between the two edge groups.
-3. **PDM decimation and anti-alias filtering**
-   - For the first ultrasonic mode, decimate 3.072 MHz to 192 kS/s with a CIC and use a compensating anti-alias FIR before converting to 96 kS/s. A direct 3rd-order CIC to 96 kS/s attenuates 40 kHz by about 7.9 dB and provides weak rejection of energy that folds into the imaging band.
-   - With the 132-byte frame below the USB payload rates are **6.34 MB/s** at 48 kS/s, **12.67 MB/s** at 96 kS/s and **25.34 MB/s** at 192 kS/s. Treat 192 kS/s and the usable upper acoustic band as prototype measurements.
-4. **Sync FT245 FIFO Framing (`FT_D[7:0]`, `FT_TXE_N`, `FT_WR_N`, `FT_OE_N`, `FT_RD_N`, `FT_SIWU_N`):**
-   - Cross from the `PDM_CLK` domain into the `60 MHz` `FT_CLKOUT` domain via a dual-clock M9K FIFO (`DCFIFO`).
-   - Emit 132-byte frames `[0xAA, 0x55, seq_lo, seq_hi, ch0_lo, ch0_hi, ..., ch63_lo, ch63_hi]` while `FT_TXE_N == 0`. Count FIFO overruns and check sequence continuity under concurrent video capture. The FPGA's entire 414 Kbit memory could buffer only about 4 ms at 96 kS/s, and the actual FIFO will be smaller.
+### Step 2 — One-Time `FT232HL` EEPROM Setup (Sync FT245 FIFO Mode)
+Program `U8` (`93LC56BT`) for **245 FIFO + D2XX** operation using the included zero-initialized programmer:
 
-### Step 4 — Real-Time Host Acoustic Beamforming with Python & Acoular
-The exact 64-microphone physical coordinates are pre-exported in Acoular XML format at [soniccam64_acoular_micgeom.xml](./soniccam64_acoular_micgeom.xml).
+> **Important:** On this PCB, `FT232HL` pin `ACBUS7` (`PWRSAV#`) is unconnected. Byte `0x01` in the EEPROM **must be `0x00`** (`PWRSAV#` disabled), and unconfigured bytes **must be zeroed** (do **not** use `pyftdi`'s `FtdiEeprom.initialize()` directly on a blank `0xFF` EEPROM, as it leaves `0x01=0xFF` and `0x0A=0xFF`!). Use [host/program_ft232h_eeprom.py](../host/program_ft232h_eeprom.py), which writes a clean, byte-verified 256-byte image:
 
 ```bash
-pip install acoular opencv-python numpy scipy
+python host/program_ft232h_eeprom.py --program
+mpremote connect /dev/ttyACM0 exec "import main; print(main.ft_reset())"
 ```
+Confirm `lsusb -v -d 0403:6014` now enumerates as `SonicCam / SonicCam-64 Audio` with Bulk endpoints (`EP 0x81 IN`, `EP 0x02 OUT`).
 
-Minimal real-time Delay-and-Sum / Functional Beamforming pipeline (with live `SHT40` speed-of-sound update and optical overlay):
+### Step 3 — End-to-End Hardware Verification & Live Acoustic Camera (PC & Android)
 
-```python
-import acoular as ac
-import cv2, numpy as np
+1. **Linux USB permissions** (so non-root users can open `FT232HL` and `RP2040`):
+   ```bash
+   echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6014", MODE="0666", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/65-soniccam.rules
+   echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="2e8a", MODE="0666", TAG+="uaccess"' | sudo tee -a /etc/udev/rules.d/65-soniccam.rules
+   sudo udevadm control --reload-rules && sudo udevadm trigger
+   ```
+2. **Run automated bring-up check** (verifies `60,000 kHz` `FT_CLKOUT`, bit-exact `96 kS/s` synthetic link test at `12.7 MB/s`, 64-mic live RMS health, spectrum & DAS plots):
+   ```bash
+   python host/soniccam_bringup.py --port /dev/ttyACM0 --mode 0 --gain 2
+   ```
+3. **Run the live PC Functional Beamforming Web UI** (streams live `1280×720` UVC MJPEG + `~20 fps` eigen-cleaned Functional Beamforming with Noise Squelch + built-in Left/Right test-tone generator at `http://127.0.0.1:8765`):
+   ```bash
+   python host/soniccam_web.py --camera /dev/video0 --rp-port /dev/ttyACM0
+   ```
+4. **Standalone Android USB-OTG App (`android/`):**
+   Build the installable Android APK (`arm64-v8a` + `armeabi-v7a`, native C11 Functional Beamforming + direct `usbdevfs` UVC MJPEG + H.264/AAC MP4 recording to Gallery) with `./android/build_apk.sh` and install `android/SonicCam64.apk` on your phone. Plug SonicCam-64 in via USB-C OTG and accept the USB/Camera prompts.
 
-# 1. Load exact SonicCam-64 Vogel-spiral microphone geometry
-mg = ac.MicGeom(from_file="docs/soniccam64_acoular_micgeom.xml")
-
-# 2. Define imaging grid matching your M12 lens FOV at working distance z (meters)
-z_dist = 1.5  # meters to target
-rg = ac.RectGrid(x_min=-0.75, x_max=0.75, y_min=-0.56, y_max=0.56, z=z_dist, increment=0.025)
-
-# 3. Live speed of sound from RP2040 + SHT40 (e.g. T = 22.0 C -> 344.4 m/s)
-env = ac.Environment(c=344.4)
-st = ac.SteeringVector(grid=rg, mics=mg, env=env, steer_type="true location")
-
-# 4. Feed buffered 64-ch int16 frame block (shape: N_samples x 64, fs = 96000 or 192000 Hz)
-# ts = ac.TimeSamples(data=pcm_block, sample_freq=96000.0)
-# ps = ac.PowerSpectra(time_data=ts, block_size=512, window="Hanning")
-# bb = ac.BeamformerBase(freq_data=ps, steer=st)
-# # Or ac.BeamformerCleanSC(freq_data=ps, steer=st)       # High-res sidelobe removal!
-# map_db = ac.L_p(bb.synthetic(f=40000.0, num=0))         # Single FFT bin for first tone test
-```
-
-Calibrate the optical lens intrinsics and the camera-to-array transform, then project the acoustic grid onto the camera image. Timestamp both streams and measure end-to-end update rate with the selected host and camera mode.
+### Step 4 — Cyclone IV E Gateware Details (`fpga/`)
+- Source: [fpga/soniccam_top.v](../fpga/soniccam_top.v), [fpga/soniccam.sdc](../fpga/soniccam.sdc), [fpga/gen_qsf.py](../fpga/gen_qsf.py) (compiled in Quartus Prime Lite 21.1.1 with **0 timing violations**, `7,316 / 10,320` LEs `71%`, `134,720 / 423,936` M9K bits `32%`).
+- `49.152 MHz` oscillator → exact `3.072 MHz` 50%-duty `FPGA_PDM_CLK_OUT` → 64-ch DDR PDM capture (`MK1..MK64` Acoular order) → 4-lane TDM 3rd-order CIC (`mode 0`: `96 kS/s`, `mode 1`: `48 kS/s`, `mode 2`: synthetic test pattern) → 16 KB dual-clock M9K FIFO (`49.152 MHz` → `60 MHz` `FT_CLKOUT`) → registered Sync FT245 FIFO transmitter (`132`-byte frames `[0xAA, 0x55, seq_lo, seq_hi, ch0..ch63]`, `12.67 MB/s` at `96 kS/s`).
+- Exact Acoular mic geometry: [soniccam64_acoular_micgeom.xml](./soniccam64_acoular_micgeom.xml).
 
 ---
 

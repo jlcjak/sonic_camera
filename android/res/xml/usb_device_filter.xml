@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FT232HL 64-ch Sync FT245 FIFO -->
+    <usb-device vendor-id="1027" product-id="24596" />
+    <!-- RP2040 MicroPython Supervisor -->
+    <usb-device vendor-id="11914" product-id="5" />
+    <!-- Innomaker U20CAM-1080p-S1 UVC Camera -->
+    <usb-device vendor-id="3141" product-id="25446" />
+    <!-- Any standard USB Video Class camera -->
+    <usb-device class="14" />
+</resources>
