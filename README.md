@@ -1,5 +1,7 @@
 # SonicCam-64
 
+Made with <a href="https://github.com/BackplaneWorks/Backplane"><img src="https://raw.githubusercontent.com/BackplaneWorks/Backplane/b25d653ed177773ffa354bd727b68f56671b9385/assets/icon/backplane-128.png" width="22" height="22" align="absmiddle" alt=""> <strong>Backplane</strong></a>
+
 **An open-hardware, single-cable USB-C 64-channel ultrasonic acoustic camera — ~$100 core BOM, running live on Linux and Android.**
 
 Sixty-four ultrasonic MEMS microphones arranged in a 146 mm Vogel spiral around a coaxial optical camera capture synchronous 96 kS/s audio through a Cyclone IV E FPGA (`EP4CE10`) and stream raw 64-channel PCM (`12.7 MB/s`) + live video over a single USB-C cable.
