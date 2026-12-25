@@ -173,14 +173,13 @@ module soniccam_top (
 
     // -------------------------------------------------------------------------
     // PDM Clock (3.072 MHz) & 64-Channel DDR Capture
-    // clk_div = 0..15 at 49.152 MHz:
-    //   0..7  -> pdm_clk_out = 0 (even mics MK2,4..64 valid; sample at clk_div=7)
-    //   8..15 -> pdm_clk_out = 1 (odd  mics MK1,3..63 valid; sample at clk_div=15)
-    // -------------------------------------------------------------------------
+    // SPH0641LM4H-1 Table 7: SELECT=GND drives after the falling edge
+    // (odd MK, capture at clk_div=7), SELECT=VDD after the rising edge
+    // (even MK, capture at clk_div=15). MK1 is channel 0.
     reg [3:0]  clk_div = 4'd0;
     reg [31:0] pdm_d_s1 = 32'd0;
     reg [31:0] pdm_d_s2 = 32'd0;
-    reg [31:0] pdm_even_cap = 32'd0;
+    reg [31:0] pdm_odd_cap = 32'd0;
     reg [63:0] pdm_bits = 64'd0;
     reg        pdm_sample_strobe = 1'b0;
 
@@ -207,11 +206,11 @@ module soniccam_top (
             pdm_sample_strobe <= 1'b0;
 
             if (clk_div == 4'd7) begin
-                pdm_even_cap <= pdm_d_s2;
+                pdm_odd_cap <= pdm_d_s2;
             end else if (clk_div == 4'd15) begin
                 for (mi = 0; mi < 32; mi = mi + 1) begin
-                    pdm_bits[2*mi]     <= pdm_d_s2[mi];     // Odd  MK{2*mi+1}, SEL=GND (CLK=1)
-                    pdm_bits[2*mi + 1] <= pdm_even_cap[mi]; // Even MK{2*mi+2}, SEL=3V3 (CLK=0)
+                    pdm_bits[2*mi]     <= pdm_odd_cap[mi];
+                    pdm_bits[2*mi + 1] <= pdm_d_s2[mi];
                 end
                 pdm_sample_strobe <= 1'b1;
             end
